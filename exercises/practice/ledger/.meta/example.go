@@ -125,21 +125,25 @@ func americanCurrencyFormat(symbol string, cents int, negative bool) string {
 func moneyToString(cents int, thousandsSep, decimalSep string) string {
 	centsStr := fmt.Sprintf("%03d", cents) // Pad to 3 digits
 	centsPart := centsStr[len(centsStr)-2:]
-	rest := centsStr[:len(centsStr)-2]
-	var parts []string
-	for len(rest) > 3 {
-		parts = append(parts, rest[len(rest)-3:])
-		rest = rest[:len(rest)-3]
+	wholeAmount := centsStr[:len(centsStr)-2]
+
+	// Collect digit groups from right to left, then reverse them for display.
+	var groupsFromRight []string
+	for len(wholeAmount) > 3 {
+		groupsFromRight = append(groupsFromRight, wholeAmount[len(wholeAmount)-3:])
+		wholeAmount = wholeAmount[:len(wholeAmount)-3]
 	}
-	if len(rest) > 0 {
-		parts = append(parts, rest)
+	if len(wholeAmount) > 0 {
+		groupsFromRight = append(groupsFromRight, wholeAmount)
 	}
-	revParts := make([]string, 0, len(parts))
-	for i := len(parts) - 1; i >= 0; i-- {
-		revParts = append(revParts, parts[i])
+
+	groupsInDisplayOrder := make([]string, 0, len(groupsFromRight))
+	for i := len(groupsFromRight) - 1; i >= 0; i-- {
+		groupsInDisplayOrder = append(groupsInDisplayOrder, groupsFromRight[i])
 	}
+
 	var buf bytes.Buffer
-	buf.WriteString(strings.Join(revParts, thousandsSep))
+	buf.WriteString(strings.Join(groupsInDisplayOrder, thousandsSep))
 	buf.WriteString(decimalSep)
 	buf.WriteString(centsPart)
 	return buf.String()
