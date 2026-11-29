@@ -1,0 +1,5 @@
+Diagnostic case: discards everything
+Input: [1, 3, 5]
+Predicate: always true
+Expected Discard result: []
+Mutant Discard result: [1, 3, 5]
