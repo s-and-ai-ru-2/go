@@ -298,6 +298,12 @@ func (p *PuzzleDetails) updateDetails() error {
 	return err
 }
 
+// JigsawData performs at most seven refinement passes because each
+// successful pass establishes at least one of the seven puzzle fields.
+// Most helpers do constant work. The square-inside scan examines at most
+// Inside candidates; the aspect-ratio and border scans each examine at most
+// Pieces candidates. Thus worst-case time is O(Pieces + Inside), with O(1)
+// auxiliary space. These scans stop early when they find a matching layout.
 func JigsawData(details PuzzleDetails) (PuzzleDetails, error) {
 	p := &details
 	for p.detailsKnown() != 7 {

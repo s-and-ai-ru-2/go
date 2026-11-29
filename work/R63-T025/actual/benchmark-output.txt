@@ -1,0 +1,21 @@
+goos: darwin
+goarch: arm64
+pkg: piecingittogether
+cpu: Apple M5
+BenchmarkScaling/Pieces_40-10         	 3333996	        32.06 ns/op
+BenchmarkScaling/Pieces_40-10         	 4168976	        28.83 ns/op
+BenchmarkScaling/Pieces_40-10         	 4133280	        28.94 ns/op
+BenchmarkScaling/Pieces_40-10         	 4149174	        29.01 ns/op
+BenchmarkScaling/Pieces_40-10         	 4142466	        29.00 ns/op
+BenchmarkScaling/Pieces_1000-10       	 1702845	        70.43 ns/op
+BenchmarkScaling/Pieces_1000-10       	 1702896	        70.44 ns/op
+BenchmarkScaling/Pieces_1000-10       	 1702422	        70.46 ns/op
+BenchmarkScaling/Pieces_1000-10       	 1659381	        71.02 ns/op
+BenchmarkScaling/Pieces_1000-10       	 1718254	        69.34 ns/op
+BenchmarkScaling/Pieces_9000-10       	  728689	       162.0 ns/op
+BenchmarkScaling/Pieces_9000-10       	  728210	       159.7 ns/op
+BenchmarkScaling/Pieces_9000-10       	  731074	       161.1 ns/op
+BenchmarkScaling/Pieces_9000-10       	  728634	       160.9 ns/op
+BenchmarkScaling/Pieces_9000-10       	  721586	       161.4 ns/op
+PASS
+ok  	piecingittogether	1.855s
