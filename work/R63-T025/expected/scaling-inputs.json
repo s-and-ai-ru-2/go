@@ -1,0 +1,25 @@
+{
+  "40": {
+    "pieces": 40,
+    "rows": 5,
+    "columns": 8,
+    "border": 22,
+    "inside": 18
+  },
+  "1000": {
+    "pieces": 1000,
+    "rows": 25,
+    "columns": 40,
+    "border": 126,
+    "inside": 874
+  },
+  "9000": {
+    "pieces": 9000,
+    "rows": 75,
+    "columns": 120,
+    "border": 386,
+    "inside": 8614
+  },
+  "aspect_ratio": 1.6,
+  "format": "landscape"
+}
