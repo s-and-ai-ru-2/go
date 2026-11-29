@@ -1,0 +1,43 @@
+=== RUN   TestInt
+=== RUN   TestInt/keep_on_empty_list_returns_empty_list
+=== RUN   TestInt/keeps_everything
+=== RUN   TestInt/keeps_nothing
+=== RUN   TestInt/keeps_first_and_last
+=== RUN   TestInt/keeps_neither_first_nor_last
+=== RUN   TestInt/discard_on_empty_list_returns_empty_list
+=== RUN   TestInt/discards_everything
+    strain_test.go:23: Discard([]int{1, 3, 5}, "func(x int) bool { return  true }") = []int{1, 3, 5}, want []int(nil)
+=== RUN   TestInt/discards_nothing
+    strain_test.go:23: Discard([]int{1, 3, 5}, "func(x int) bool { return  false }") = []int{}, want []int{1, 3, 5}
+=== RUN   TestInt/discards_first_and_last
+    strain_test.go:23: Discard([]int{1, 2, 3}, "func(x int) bool { return  x % 2 == 1 }") = []int{1, 3}, want []int{2}
+=== RUN   TestInt/discards_neither_first_nor_last
+    strain_test.go:23: Discard([]int{1, 2, 3}, "func(x int) bool { return  x % 2 == 0 }") = []int{2}, want []int{1, 3}
+--- FAIL: TestInt (0.00s)
+    --- PASS: TestInt/keep_on_empty_list_returns_empty_list (0.00s)
+    --- PASS: TestInt/keeps_everything (0.00s)
+    --- PASS: TestInt/keeps_nothing (0.00s)
+    --- PASS: TestInt/keeps_first_and_last (0.00s)
+    --- PASS: TestInt/keeps_neither_first_nor_last (0.00s)
+    --- PASS: TestInt/discard_on_empty_list_returns_empty_list (0.00s)
+    --- FAIL: TestInt/discards_everything (0.00s)
+    --- FAIL: TestInt/discards_nothing (0.00s)
+    --- FAIL: TestInt/discards_first_and_last (0.00s)
+    --- FAIL: TestInt/discards_neither_first_nor_last (0.00s)
+=== RUN   TestString
+=== RUN   TestString/keeps_strings
+=== RUN   TestString/discards_strings
+    strain_test.go:43: Discard([]string{"apple", "zebra", "banana", "zombies", "cherimoya", "zealot"}, "func(x string) bool { return  strings.HasPrefix(x, \"z\") }") = []string{"zebra", "zombies", "zealot"}, want []string{"apple", "banana", "cherimoya"}
+--- FAIL: TestString (0.00s)
+    --- PASS: TestString/keeps_strings (0.00s)
+    --- FAIL: TestString/discards_strings (0.00s)
+=== RUN   TestSlice
+=== RUN   TestSlice/keeps_lists
+=== RUN   TestSlice/discards_lists
+    strain_test.go:63: Discard([][]int{[]int{1, 2, 3}, []int{5, 5, 5}, []int{5, 1, 2}, []int{2, 1, 2}, []int{1, 5, 2}, []int{2, 2, 1}, []int{1, 2, 5}}, "func(x []int) bool { return  slices.Contains(x, 5) }") = [][]int{[]int{5, 5, 5}, []int{5, 1, 2}, []int{1, 5, 2}, []int{1, 2, 5}}, want [][]int{[]int{1, 2, 3}, []int{2, 1, 2}, []int{2, 2, 1}}
+--- FAIL: TestSlice (0.00s)
+    --- PASS: TestSlice/keeps_lists (0.00s)
+    --- FAIL: TestSlice/discards_lists (0.00s)
+FAIL
+FAIL	strain	0.418s
+FAIL

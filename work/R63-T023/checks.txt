@@ -1,0 +1,4 @@
+PASS: original reference passed 14 cases.
+PASS: mutant executed 14 cases.
+PASS: mutant failed the named case: TestInt/discards_everything.
+PASS: learner solution was not modified.
