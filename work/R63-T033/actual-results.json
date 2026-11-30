@@ -1,0 +1,23 @@
+{
+  "task": "R63-T033",
+  "stub_exit_code": 1,
+  "reference_exit_code": 0,
+  "reference_executed_count": 26,
+  "reference_passed_count": 26,
+  "mutant_exit_code": 1,
+  "mutant_executed_count": 26,
+  "mutant_passed_count": 23,
+  "mutant_failed_tests": [
+    "TestHey/question_with_no_letters",
+    "TestHey/non-letters_with_question",
+    "TestHey/no_letters"
+  ],
+  "mutant_failure_outputs": {
+    "TestHey/question_with_no_letters": "=== RUN   TestHey/question_with_no_letters\n    bob_test.go:10: Hey(\"4?\") = \"Calm down, I know what I'm doing!\", want: \"Sure.\"\n--- FAIL: TestHey/question_with_no_letters (0.00s)\n",
+    "TestHey/non-letters_with_question": "=== RUN   TestHey/non-letters_with_question\n    bob_test.go:10: Hey(\":) ?\") = \"Calm down, I know what I'm doing!\", want: \"Sure.\"\n--- FAIL: TestHey/non-letters_with_question (0.00s)\n",
+    "TestHey/no_letters": "=== RUN   TestHey/no_letters\n    bob_test.go:10: Hey(\"1, 2, 3\") = \"Whoa, chill out!\", want: \"Whatever.\"\n--- FAIL: TestHey/no_letters (0.00s)\n"
+  },
+  "minimal_reduction_reference_rc": 0,
+  "minimal_reduction_mutant_rc": 1,
+  "gofmt_clean": true
+}

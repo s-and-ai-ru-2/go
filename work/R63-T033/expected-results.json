@@ -1,0 +1,25 @@
+{
+  "task": "R63-T033",
+  "exercise": "exercises/practice/bob",
+  "mutant_original_line": "return strings.ToUpper(remark) == remark && strings.ToLower(remark) != strings.ToUpper(remark)",
+  "mutant_replaced_line": "return strings.ToUpper(remark) == remark",
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_executed_cases": 26,
+  "expected_mutant_exit_nonzero": true,
+  "expected_rejecting_tests": {
+    "TestHey/question_with_no_letters": "bb0011c5-cd52-4a5b-8bfb-a87b6283b0e2",
+    "TestHey/non-letters_with_question": "9bfc677d-ea3a-45f2-be44-35bc8fa3753e",
+    "TestHey/no_letters": "f7bc4b92-bdff-421e-a238-ae97f230ccac"
+  },
+  "minimal_reduced_inputs": {
+    "question_without_letters": {
+      "input": "?",
+      "expected": "Sure."
+    },
+    "statement_without_letters": {
+      "input": "1",
+      "expected": "Whatever."
+    }
+  }
+}
