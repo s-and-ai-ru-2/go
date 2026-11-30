@@ -1,0 +1,317 @@
+{
+  "task": "R63-T049",
+  "generated_at": "2026-11-30T03:38:27+00:00",
+  "tool_versions": {
+    "go": "go version go1.24.7 linux/amd64",
+    "gofmt": "bundled with go",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "git_head": "dafded5b8d89b1d289053efb9a7b2783a22a07b0"
+  },
+  "local_toolchain_override": true,
+  "inputs": {
+    "exercise": "exercises/practice/diamond",
+    "config_files": {
+      "solution": [
+        "exercises/practice/diamond/diamond.go"
+      ],
+      "test": [
+        "exercises/practice/diamond/diamond_test.go",
+        "exercises/practice/diamond/cases_test.go"
+      ],
+      "example": [
+        "exercises/practice/diamond/.meta/example.go"
+      ]
+    },
+    "named_cases": [
+      "Degenerate case with a single 'A' row",
+      "Degenerate case with no row containing 3 distinct groups of spaces",
+      "Smallest non-degenerate case with odd diamond side length",
+      "Smallest non-degenerate case with even diamond side length",
+      "Largest possible diamond"
+    ],
+    "learner_sha256": {
+      "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+      "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+      "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+    },
+    "broken_reference_source": "package diamond\n\nfunc Gen(char byte) (string, error) { return \"A\", nil }\n",
+    "scenarios": [
+      {
+        "scenario": "real reference",
+        "command": "/home/claude/go/tools/course_checks/r63-t049.py --json --local-toolchain",
+        "expected_exit": 0,
+        "actual_exit": 0,
+        "tempdir": "/tmp/r63-t049-diamond-8h83jods",
+        "tempdir_exists_after": false,
+        "cases_run": 17,
+        "learner_hashes_unchanged": true
+      },
+      {
+        "scenario": "failing reference",
+        "command": "/home/claude/go/tools/course_checks/r63-t049.py --json --reference /tmp/diamond-broken-ref-kfusrb6v/broken_example.go --local-toolchain",
+        "expected_exit": 1,
+        "actual_exit": 1,
+        "tempdir": "/tmp/r63-t049-diamond-i0el3ue_",
+        "tempdir_exists_after": false,
+        "cases_run": 17,
+        "learner_hashes_unchanged": true
+      },
+      {
+        "scenario": "empty test selection",
+        "command": "/home/claude/go/tools/course_checks/r63-t049.py --json --run ^$ --local-toolchain",
+        "expected_exit": 1,
+        "actual_exit": 1,
+        "tempdir": "/tmp/r63-t049-diamond-k9m3dl6p",
+        "tempdir_exists_after": false,
+        "cases_run": 0,
+        "learner_hashes_unchanged": true
+      },
+      {
+        "scenario": "interrupted SIGINT",
+        "command": "/home/claude/go/tools/course_checks/r63-t049.py --local-toolchain  (+SIGINT)",
+        "expected_exit": 130,
+        "actual_exit": 130,
+        "tempdir": "/tmp/r63-t049-diamond-qlsi0qsj",
+        "tempdir_exists_after": false,
+        "cases_run": null,
+        "learner_hashes_unchanged": true
+      },
+      {
+        "scenario": "interrupted SIGTERM",
+        "command": "/home/claude/go/tools/course_checks/r63-t049.py --local-toolchain  (+SIGTERM)",
+        "expected_exit": 130,
+        "actual_exit": 130,
+        "tempdir": "/tmp/r63-t049-diamond-xc_s57y4",
+        "tempdir_exists_after": false,
+        "cases_run": null,
+        "learner_hashes_unchanged": true
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "name": "real reference: runner exit status is 0",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "real reference: cases reported > 0",
+      "ok": true,
+      "expected": "> 0",
+      "actual": 17
+    },
+    {
+      "name": "real reference: temporary directory cleaned up",
+      "ok": true,
+      "expected": "removed",
+      "actual": "/tmp/r63-t049-diamond-8h83jods"
+    },
+    {
+      "name": "real reference: learner hashes unchanged",
+      "ok": true,
+      "expected": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      },
+      "actual": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      }
+    },
+    {
+      "name": "real reference: all 5 named cases passed",
+      "ok": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "real reference: every enabled tests.toml case is generated",
+      "ok": true,
+      "expected": 5,
+      "actual": 5
+    },
+    {
+      "name": "real reference: all property-based tests passed too",
+      "ok": true,
+      "expected": "all passed",
+      "actual": 0
+    },
+    {
+      "name": "failing reference: runner exit status is 1",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "failing reference: cases reported > 0",
+      "ok": true,
+      "expected": "> 0",
+      "actual": 17
+    },
+    {
+      "name": "failing reference: temporary directory cleaned up",
+      "ok": true,
+      "expected": "removed",
+      "actual": "/tmp/r63-t049-diamond-i0el3ue_"
+    },
+    {
+      "name": "failing reference: learner hashes unchanged",
+      "ok": true,
+      "expected": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      },
+      "actual": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      }
+    },
+    {
+      "name": "failing reference: failures are counted and propagated",
+      "ok": true,
+      "expected": ">0 failed",
+      "actual": 6
+    },
+    {
+      "name": "empty test selection: runner exit status is 1",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "empty test selection: cases reported = 0",
+      "ok": true,
+      "expected": "= 0",
+      "actual": 0
+    },
+    {
+      "name": "empty test selection: temporary directory cleaned up",
+      "ok": true,
+      "expected": "removed",
+      "actual": "/tmp/r63-t049-diamond-k9m3dl6p"
+    },
+    {
+      "name": "empty test selection: learner hashes unchanged",
+      "ok": true,
+      "expected": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      },
+      "actual": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      }
+    },
+    {
+      "name": "empty test selection: reported as a zero-test run",
+      "ok": true,
+      "expected": "zero test cases executed",
+      "actual": "zero test cases executed"
+    },
+    {
+      "name": "interrupted SIGINT: runner exit status is 130",
+      "ok": true,
+      "expected": 130,
+      "actual": 130
+    },
+    {
+      "name": "interrupted SIGINT: temporary directory cleaned up",
+      "ok": true,
+      "expected": "removed",
+      "actual": "/tmp/r63-t049-diamond-qlsi0qsj"
+    },
+    {
+      "name": "interrupted SIGINT: learner hashes unchanged",
+      "ok": true,
+      "expected": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      },
+      "actual": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      }
+    },
+    {
+      "name": "interrupted SIGTERM: runner exit status is 130",
+      "ok": true,
+      "expected": 130,
+      "actual": 130
+    },
+    {
+      "name": "interrupted SIGTERM: temporary directory cleaned up",
+      "ok": true,
+      "expected": "removed",
+      "actual": "/tmp/r63-t049-diamond-xc_s57y4"
+    },
+    {
+      "name": "interrupted SIGTERM: learner hashes unchanged",
+      "ok": true,
+      "expected": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      },
+      "actual": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      }
+    },
+    {
+      "name": "learner stub is still unsolved (its go test run fails)",
+      "ok": true,
+      "expected": "non-zero",
+      "actual": 1
+    },
+    {
+      "name": "docs/maintenance/diamond.md exists",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "doc gives the runner command",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "doc lists tool requirements (Go, gofmt, Python 3)",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "doc documents every runner exit status",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "learner files unchanged across the whole check",
+      "ok": true,
+      "expected": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      },
+      "actual": {
+        "exercises/practice/diamond/cases_test.go": "584b49e0c46897d453bad8faf5f4732c8d6cf66648d0df906639f560e07bc8d9",
+        "exercises/practice/diamond/diamond.go": "f6bfcb06c516cf9e8753b8e31b3773090b69ebbeb23c6982b3f8bf24fd51506e",
+        "exercises/practice/diamond/diamond_test.go": "ebcd814fd6ef532ef400056e64b83728d8b67231a609477511f1bd3a88cd83b7"
+      }
+    }
+  ],
+  "result": "PASS"
+}
