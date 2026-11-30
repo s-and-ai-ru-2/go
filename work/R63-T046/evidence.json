@@ -1,0 +1,227 @@
+{
+  "task": "R63-T046",
+  "generated_at": "2026-11-30T03:38:24+00:00",
+  "tool_versions": {
+    "go": "go version go1.24.7 linux/amd64",
+    "gofmt": "bundled with go",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "git_head": "dafded5b8d89b1d289053efb9a7b2783a22a07b0"
+  },
+  "local_toolchain_override": true,
+  "inputs": {
+    "exercise": "exercises/practice/grains",
+    "config_files": {
+      "solution": [
+        "exercises/practice/grains/grains.go"
+      ],
+      "test": [
+        "exercises/practice/grains/grains_test.go",
+        "exercises/practice/grains/cases_test.go"
+      ],
+      "example": [
+        "exercises/practice/grains/.meta/example.go"
+      ]
+    },
+    "implementations": {
+      "reference": "exercises/practice/grains/.meta/example.go",
+      "alternative": "work/R63-T046/alternative.go"
+    },
+    "named_cases": [
+      "grains on square 1",
+      "grains on square 2",
+      "grains on square 3",
+      "grains on square 4",
+      "grains on square 16",
+      "grains on square 32",
+      "grains on square 64",
+      "square 0 is invalid",
+      "negative square is invalid",
+      "square greater than 64 is invalid"
+    ],
+    "enabled_toml_cases": 11,
+    "learner_sha256": {
+      "exercises/practice/grains/cases_test.go": "b3dedb291b851be117fa26f290165fc7d0ed997a8e182c441c481e6163bb9a8b",
+      "exercises/practice/grains/grains.go": "cf5e6a2892739242a307283a33320fd81d50c542b06b3c65521cee19de40b451",
+      "exercises/practice/grains/grains_test.go": "0de13934dd9dc0f30ed90f28099423e0a8f2a38fa1652a9b3e146606d9290f9b"
+    },
+    "reference_run": {
+      "command": "go test -count=1 -json ./...",
+      "returncode": 0,
+      "cases_run": 11,
+      "passed": 11,
+      "failed": 0
+    },
+    "alternative_run": {
+      "command": "go test -count=1 -json ./...",
+      "returncode": 0,
+      "cases_run": 11,
+      "passed": 11,
+      "failed": 0
+    },
+    "self_tests": {
+      "zero_run_cases": 0,
+      "broken_returncode": 1,
+      "broken_failed_cases": 11
+    }
+  },
+  "assertions": [
+    {
+      "name": "tests.toml enabled cases = generated Square cases + 1 Total case",
+      "ok": true,
+      "expected": 11,
+      "actual": 11
+    },
+    {
+      "name": "reference: go test exit code is 0",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "reference: at least one case executed",
+      "ok": true,
+      "expected": ">0",
+      "actual": 11
+    },
+    {
+      "name": "reference: no failing cases",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "reference: all 10 named cases passed",
+      "ok": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "learner stub is still unsolved (its go test run fails)",
+      "ok": true,
+      "expected": "non-zero",
+      "actual": 1
+    },
+    {
+      "name": "alternative: passes (exit 0, >0 cases, no failures)",
+      "ok": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "reference and alternative pass the identical set of cases",
+      "ok": true,
+      "expected": [
+        "TestSquare",
+        "TestSquare/grains_on_square_1",
+        "TestSquare/grains_on_square_16",
+        "TestSquare/grains_on_square_2",
+        "TestSquare/grains_on_square_3",
+        "TestSquare/grains_on_square_32",
+        "TestSquare/grains_on_square_4",
+        "TestSquare/grains_on_square_64",
+        "TestSquare/negative_square_is_invalid",
+        "TestSquare/square_0_is_invalid",
+        "TestSquare/square_greater_than_64_is_invalid",
+        "TestTotal"
+      ],
+      "actual": [
+        "TestSquare",
+        "TestSquare/grains_on_square_1",
+        "TestSquare/grains_on_square_16",
+        "TestSquare/grains_on_square_2",
+        "TestSquare/grains_on_square_3",
+        "TestSquare/grains_on_square_32",
+        "TestSquare/grains_on_square_4",
+        "TestSquare/grains_on_square_64",
+        "TestSquare/negative_square_is_invalid",
+        "TestSquare/square_0_is_invalid",
+        "TestSquare/square_greater_than_64_is_invalid",
+        "TestTotal"
+      ]
+    },
+    {
+      "name": "self-test: zero-test run is rejected",
+      "ok": true,
+      "expected": "rejected",
+      "actual": [
+        "zero test cases executed"
+      ]
+    },
+    {
+      "name": "self-test: failing reference gives non-zero child exit and is rejected",
+      "ok": true,
+      "expected": "non-zero + rejected",
+      "actual": {
+        "returncode": 1,
+        "verdict": [
+          "go test exited with 1",
+          "11 case(s) failed"
+        ]
+      }
+    },
+    {
+      "name": "hints.md exists",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "hints.md has an approach-selection section",
+      "ok": true,
+      "expected": "## Choosing an approach",
+      "actual": null
+    },
+    {
+      "name": "hints.md has a worked example",
+      "ok": true,
+      "expected": "### Worked example",
+      "actual": null
+    },
+    {
+      "name": "hints.md states a trade-off",
+      "ok": true,
+      "expected": "trade-off",
+      "actual": null
+    },
+    {
+      "name": "hints.md does not list a full solution",
+      "ok": true,
+      "expected": "no func Square/Total",
+      "actual": null
+    },
+    {
+      "name": "worked example value for square 1 is correct",
+      "ok": true,
+      "expected": 1,
+      "actual": null
+    },
+    {
+      "name": "worked example value for square 3 is correct",
+      "ok": true,
+      "expected": 4,
+      "actual": null
+    },
+    {
+      "name": "worked example value for square 64 is correct",
+      "ok": true,
+      "expected": 9223372036854775808,
+      "actual": null
+    },
+    {
+      "name": "learner files unchanged (sha256 before == after)",
+      "ok": true,
+      "expected": {
+        "exercises/practice/grains/cases_test.go": "b3dedb291b851be117fa26f290165fc7d0ed997a8e182c441c481e6163bb9a8b",
+        "exercises/practice/grains/grains.go": "cf5e6a2892739242a307283a33320fd81d50c542b06b3c65521cee19de40b451",
+        "exercises/practice/grains/grains_test.go": "0de13934dd9dc0f30ed90f28099423e0a8f2a38fa1652a9b3e146606d9290f9b"
+      },
+      "actual": {
+        "exercises/practice/grains/cases_test.go": "b3dedb291b851be117fa26f290165fc7d0ed997a8e182c441c481e6163bb9a8b",
+        "exercises/practice/grains/grains.go": "cf5e6a2892739242a307283a33320fd81d50c542b06b3c65521cee19de40b451",
+        "exercises/practice/grains/grains_test.go": "0de13934dd9dc0f30ed90f28099423e0a8f2a38fa1652a9b3e146606d9290f9b"
+      }
+    }
+  ],
+  "result": "PASS"
+}
