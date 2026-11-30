@@ -1,0 +1,4 @@
+$ go run .
+[]int64(nil) []int64{}
+0 0
+true false

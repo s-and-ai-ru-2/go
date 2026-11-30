@@ -1,0 +1,247 @@
+{
+  "task": "R63-T047",
+  "generated_at": "2026-11-30T03:38:25+00:00",
+  "tool_versions": {
+    "go": "go version go1.24.7 linux/amd64",
+    "gofmt": "bundled with go",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "git_head": "dafded5b8d89b1d289053efb9a7b2783a22a07b0"
+  },
+  "local_toolchain_override": true,
+  "inputs": {
+    "exercise": "exercises/practice/prime-factors",
+    "config_files": {
+      "solution": [
+        "exercises/practice/prime-factors/prime_factors.go"
+      ],
+      "test": [
+        "exercises/practice/prime-factors/prime_factors_test.go",
+        "exercises/practice/prime-factors/cases_test.go"
+      ],
+      "example": [
+        "exercises/practice/prime-factors/.meta/example.go"
+      ]
+    },
+    "named_cases": [
+      "no factors",
+      "prime number",
+      "another prime number",
+      "square of a prime",
+      "product of first prime",
+      "cube of a prime",
+      "product of second prime",
+      "product of third prime",
+      "product of first and second prime",
+      "product of primes and non-primes",
+      "product of primes",
+      "factors include a large prime"
+    ],
+    "enabled_toml_cases": 12,
+    "construct": "[]int64{}",
+    "learner_sha256": {
+      "exercises/practice/prime-factors/cases_test.go": "9c4ea98c58ef8559e331719477c5c7405a6407bde20cad04a5c371cd0b24a44e",
+      "exercises/practice/prime-factors/prime_factors.go": "1b653de06ab3bc8d95beb07424a40cd4bfe5097d988ceac9f3e20ffd44bf0746",
+      "exercises/practice/prime-factors/prime_factors_test.go": "ca8ceb75f9fc42b40b2adc6053891bd5432d31a34da2aa1bc5bfc93fbe81dd9d"
+    },
+    "reference_run": {
+      "command": "go test -count=1 -json ./...",
+      "returncode": 0,
+      "cases_run": 12,
+      "passed": 12,
+      "failed": 0
+    },
+    "micro_examples": [
+      {
+        "index": 1,
+        "expected": "0 false\n[2 2] 2\n",
+        "returncode": 0,
+        "stdout": "0 false\n[2 2] 2\n",
+        "stderr": "",
+        "gofmt_clean": true
+      },
+      {
+        "index": 2,
+        "expected": "[]int64(nil) []int64{}\n0 0\ntrue false\n",
+        "returncode": 0,
+        "stdout": "[]int64(nil) []int64{}\n0 0\ntrue false\n",
+        "stderr": "",
+        "gofmt_clean": true
+      }
+    ],
+    "self_tests": {
+      "zero_run_cases": 0,
+      "broken_returncode": 1,
+      "broken_failed_cases": 10
+    }
+  },
+  "assertions": [
+    {
+      "name": "every enabled tests.toml case is generated in cases_test.go",
+      "ok": true,
+      "expected": 12,
+      "actual": 12
+    },
+    {
+      "name": "reference: go test exit code is 0",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "reference: at least one case executed",
+      "ok": true,
+      "expected": ">0",
+      "actual": 12
+    },
+    {
+      "name": "reference: no failing cases",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "reference: all 12 named cases passed",
+      "ok": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "learner stub is still unsolved (its go test run fails)",
+      "ok": true,
+      "expected": "non-zero",
+      "actual": 1
+    },
+    {
+      "name": "self-test: zero-test run is rejected",
+      "ok": true,
+      "expected": "rejected",
+      "actual": [
+        "zero test cases executed"
+      ]
+    },
+    {
+      "name": "self-test: failing reference gives non-zero child exit and is rejected",
+      "ok": true,
+      "expected": "non-zero + rejected",
+      "actual": {
+        "returncode": 1,
+        "verdict": [
+          "go test exited with 1",
+          "10 case(s) failed"
+        ]
+      }
+    },
+    {
+      "name": "hints.md exists",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "construct []int64{} is present in the reference",
+      "ok": true,
+      "expected": "[]int64{}",
+      "actual": null
+    },
+    {
+      "name": "reference grows the slice with append",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "hint names the construct []int64{} and append",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "hint links the Go language reference",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "hint explains why it matters for this exercise (input 1 / no factors)",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "hint does not contain a full Factors solution",
+      "ok": true,
+      "expected": "no func Factors",
+      "actual": null
+    },
+    {
+      "name": "hint has exactly two micro-examples with published output",
+      "ok": true,
+      "expected": 2,
+      "actual": 2
+    },
+    {
+      "name": "micro-example 1: gofmt-clean",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "micro-example 1: go run exits 0",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "micro-example 1: output matches the published hint",
+      "ok": true,
+      "expected": "0 false\n[2 2] 2\n",
+      "actual": "0 false\n[2 2] 2\n"
+    },
+    {
+      "name": "micro-example 1: does not solve the exercise",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "micro-example 2: gofmt-clean",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "micro-example 2: go run exits 0",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "micro-example 2: output matches the published hint",
+      "ok": true,
+      "expected": "[]int64(nil) []int64{}\n0 0\ntrue false\n",
+      "actual": "[]int64(nil) []int64{}\n0 0\ntrue false\n"
+    },
+    {
+      "name": "micro-example 2: does not solve the exercise",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "learner files unchanged (sha256 before == after)",
+      "ok": true,
+      "expected": {
+        "exercises/practice/prime-factors/cases_test.go": "9c4ea98c58ef8559e331719477c5c7405a6407bde20cad04a5c371cd0b24a44e",
+        "exercises/practice/prime-factors/prime_factors.go": "1b653de06ab3bc8d95beb07424a40cd4bfe5097d988ceac9f3e20ffd44bf0746",
+        "exercises/practice/prime-factors/prime_factors_test.go": "ca8ceb75f9fc42b40b2adc6053891bd5432d31a34da2aa1bc5bfc93fbe81dd9d"
+      },
+      "actual": {
+        "exercises/practice/prime-factors/cases_test.go": "9c4ea98c58ef8559e331719477c5c7405a6407bde20cad04a5c371cd0b24a44e",
+        "exercises/practice/prime-factors/prime_factors.go": "1b653de06ab3bc8d95beb07424a40cd4bfe5097d988ceac9f3e20ffd44bf0746",
+        "exercises/practice/prime-factors/prime_factors_test.go": "ca8ceb75f9fc42b40b2adc6053891bd5432d31a34da2aa1bc5bfc93fbe81dd9d"
+      }
+    }
+  ],
+  "result": "PASS"
+}
