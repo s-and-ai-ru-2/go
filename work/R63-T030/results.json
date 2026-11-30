@@ -1,0 +1,248 @@
+{
+  "tool_versions": {
+    "go": "go version go1.27.4 darwin/arm64",
+    "python3": "Python 3.14.7"
+  },
+  "inputs": {
+    "exercise_dir": "exercises/practice/line-up",
+    "solution_file": "line_up.go",
+    "test_files": [
+      "line_up_test.go",
+      "cases_test.go"
+    ],
+    "example_file": ".meta/example.go",
+    "expected_enabled_cases": 25
+  },
+  "runs": {
+    "learner_stub": {
+      "candidate": "learner_stub",
+      "returncode": 1,
+      "passed_count": 0,
+      "failed_count": 1,
+      "stderr": ""
+    },
+    "reference_example": {
+      "candidate": "reference_example",
+      "returncode": 0,
+      "passed_count": 25,
+      "failed_count": 0,
+      "stderr": ""
+    }
+  },
+  "decision_table": [
+    {
+      "number": 1,
+      "expected_suffix": "st",
+      "cases_suffix": "st",
+      "reference_suffix": "st",
+      "ok": true
+    },
+    {
+      "number": 2,
+      "expected_suffix": "nd",
+      "cases_suffix": "nd",
+      "reference_suffix": "nd",
+      "ok": true
+    },
+    {
+      "number": 3,
+      "expected_suffix": "rd",
+      "cases_suffix": "rd",
+      "reference_suffix": "rd",
+      "ok": true
+    },
+    {
+      "number": 4,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 5,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 6,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 7,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 8,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 9,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 10,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 11,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 12,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 13,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 21,
+      "expected_suffix": "st",
+      "cases_suffix": "st",
+      "reference_suffix": "st",
+      "ok": true
+    },
+    {
+      "number": 22,
+      "expected_suffix": "nd",
+      "cases_suffix": "nd",
+      "reference_suffix": "nd",
+      "ok": true
+    },
+    {
+      "number": 33,
+      "expected_suffix": "rd",
+      "cases_suffix": "rd",
+      "reference_suffix": "rd",
+      "ok": true
+    },
+    {
+      "number": 52,
+      "expected_suffix": "nd",
+      "cases_suffix": "nd",
+      "reference_suffix": "nd",
+      "ok": true
+    },
+    {
+      "number": 62,
+      "expected_suffix": "nd",
+      "cases_suffix": "nd",
+      "reference_suffix": "nd",
+      "ok": true
+    },
+    {
+      "number": 72,
+      "expected_suffix": "nd",
+      "cases_suffix": "nd",
+      "reference_suffix": "nd",
+      "ok": true
+    },
+    {
+      "number": 91,
+      "expected_suffix": "st",
+      "cases_suffix": "st",
+      "reference_suffix": "st",
+      "ok": true
+    },
+    {
+      "number": 100,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 101,
+      "expected_suffix": "st",
+      "cases_suffix": "st",
+      "reference_suffix": "st",
+      "ok": true
+    },
+    {
+      "number": 112,
+      "expected_suffix": "th",
+      "cases_suffix": "th",
+      "reference_suffix": "th",
+      "ok": true
+    },
+    {
+      "number": 123,
+      "expected_suffix": "rd",
+      "cases_suffix": "rd",
+      "reference_suffix": "rd",
+      "ok": true
+    },
+    {
+      "number": 972,
+      "expected_suffix": "nd",
+      "cases_suffix": "nd",
+      "reference_suffix": "nd",
+      "ok": true
+    }
+  ],
+  "assertions": [
+    {
+      "name": "learner_stub_unsolved",
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "name": "reference_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reference_executed_count",
+      "expected": 25,
+      "actual": 25,
+      "ok": true
+    },
+    {
+      "name": "reference_no_failed_subtests",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "decision_table_all_rows_match",
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "name": "hints_md_documents_key_cases",
+      "expected": true,
+      "actual": true,
+      "ok": true
+    }
+  ],
+  "all_passed": true
+}
