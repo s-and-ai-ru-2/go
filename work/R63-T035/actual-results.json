@@ -1,0 +1,176 @@
+{
+  "task": "R63-T035",
+  "stub_exit_code": 1,
+  "reference_exit_code": 0,
+  "reference_executed_count": 54,
+  "reference_passed_count": 54,
+  "correctness_before_timing_passed": true,
+  "compile_plus_correctness_wall_seconds": 0.7548,
+  "compile_only_seconds": 0.2922,
+  "binary_startup_only_seconds": 0.3772,
+  "scaling_summary": {
+    "100": {
+      "tokens": 100,
+      "repetitions": 7,
+      "samples": [
+        {
+          "iterations": 7286,
+          "ns_per_op": 6959.0,
+          "bytes_per_op": 10418.0,
+          "allocs_per_op": 88
+        },
+        {
+          "iterations": 10000,
+          "ns_per_op": 6439.0,
+          "bytes_per_op": 10416.0,
+          "allocs_per_op": 88
+        },
+        {
+          "iterations": 9380,
+          "ns_per_op": 6412.0,
+          "bytes_per_op": 10416.0,
+          "allocs_per_op": 88
+        },
+        {
+          "iterations": 10000,
+          "ns_per_op": 6375.0,
+          "bytes_per_op": 10416.0,
+          "allocs_per_op": 88
+        },
+        {
+          "iterations": 9172,
+          "ns_per_op": 6353.0,
+          "bytes_per_op": 10416.0,
+          "allocs_per_op": 88
+        },
+        {
+          "iterations": 10000,
+          "ns_per_op": 6470.0,
+          "bytes_per_op": 10416.0,
+          "allocs_per_op": 88
+        },
+        {
+          "iterations": 10000,
+          "ns_per_op": 6282.0,
+          "bytes_per_op": 10416.0,
+          "allocs_per_op": 88
+        }
+      ],
+      "median_ns_per_op": 6412.0,
+      "min_ns_per_op": 6282.0,
+      "max_ns_per_op": 6959.0,
+      "median_ns_per_token": 64.12,
+      "median_bytes_per_op": 10416.0,
+      "median_allocs_per_op": 88
+    },
+    "1000": {
+      "tokens": 1000,
+      "repetitions": 7,
+      "samples": [
+        {
+          "iterations": 1012,
+          "ns_per_op": 58532.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        },
+        {
+          "iterations": 1024,
+          "ns_per_op": 58309.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        },
+        {
+          "iterations": 1008,
+          "ns_per_op": 58620.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        },
+        {
+          "iterations": 1033,
+          "ns_per_op": 58826.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        },
+        {
+          "iterations": 1048,
+          "ns_per_op": 59310.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        },
+        {
+          "iterations": 1008,
+          "ns_per_op": 59328.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        },
+        {
+          "iterations": 954,
+          "ns_per_op": 59507.0,
+          "bytes_per_op": 111064.0,
+          "allocs_per_op": 770
+        }
+      ],
+      "median_ns_per_op": 58826.0,
+      "min_ns_per_op": 58309.0,
+      "max_ns_per_op": 59507.0,
+      "median_ns_per_token": 58.83,
+      "median_bytes_per_op": 111064.0,
+      "median_allocs_per_op": 770
+    },
+    "10000": {
+      "tokens": 10000,
+      "repetitions": 7,
+      "samples": [
+        {
+          "iterations": 100,
+          "ns_per_op": 664190.0,
+          "bytes_per_op": 1614188.0,
+          "allocs_per_op": 7534
+        },
+        {
+          "iterations": 100,
+          "ns_per_op": 657201.0,
+          "bytes_per_op": 1614191.0,
+          "allocs_per_op": 7534
+        },
+        {
+          "iterations": 100,
+          "ns_per_op": 669298.0,
+          "bytes_per_op": 1614188.0,
+          "allocs_per_op": 7534
+        },
+        {
+          "iterations": 100,
+          "ns_per_op": 674581.0,
+          "bytes_per_op": 1614189.0,
+          "allocs_per_op": 7534
+        },
+        {
+          "iterations": 100,
+          "ns_per_op": 678099.0,
+          "bytes_per_op": 1614187.0,
+          "allocs_per_op": 7534
+        },
+        {
+          "iterations": 100,
+          "ns_per_op": 668802.0,
+          "bytes_per_op": 1614190.0,
+          "allocs_per_op": 7534
+        },
+        {
+          "iterations": 100,
+          "ns_per_op": 669056.0,
+          "bytes_per_op": 1614192.0,
+          "allocs_per_op": 7534
+        }
+      ],
+      "median_ns_per_op": 669056.0,
+      "min_ns_per_op": 657201.0,
+      "max_ns_per_op": 678099.0,
+      "median_ns_per_token": 66.91,
+      "median_bytes_per_op": 1614189.0,
+      "median_allocs_per_op": 7534
+    }
+  },
+  "gofmt_clean": true
+}

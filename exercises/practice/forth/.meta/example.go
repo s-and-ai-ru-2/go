@@ -31,6 +31,18 @@ type operatorTyp struct {
 	id operatorID
 }
 
+// Forth evaluates a sequence of Forth phrases and returns the resulting stack.
+//
+// Complexity and invariants:
+//   - For N flat tokens (literals, built-in arithmetic/stack ops, and non-nested
+//     user-defined words), parse + execution run in O(N) time and O(N) space:
+//     each token is parsed once into operatorTyp and each operator runs in O(1)
+//     amortized time on the slice stack.
+//   - Stack invariant: binary arithmetic ops require len(stack) >= 2; DUP/DROP
+//     require >= 1; SWAP/OVER require >= 2; division checks divisor != 0.
+//   - User-defined words are eagerly copied (inlined) at parse time rather than
+//     dispatched by reference, so D chained definitions that each invoke the
+//     prior word b > 1 times expand to Theta(b^D) operators in time and memory.
 func Forth(input []string) (result []int, err error) {
 	if len(input) == 0 {
 		return []int{}, nil
@@ -59,7 +71,10 @@ func Forth(input []string) (result []int, err error) {
 }
 
 // parse given phrase, returning an operator list, and updating
-// a userDefs map for any user definifion of words in phrase.
+// a userDefs map for any user definition of words in phrase.
+// Existing entries in userDefs are copied by value into oplist/userops, which
+// preserves lexical redefinition semantics (later redefinitions do not mutate
+// earlier words) at the cost of eager operator expansion.
 func parse(phrase string, userDefs map[string][]operatorTyp) (oplist []operatorTyp, err error) {
 	words := strings.FieldsFunc(phrase,
 		func(r rune) bool {

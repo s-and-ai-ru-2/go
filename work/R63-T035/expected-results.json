@@ -1,0 +1,18 @@
+{
+  "task": "R63-T035",
+  "exercise": "exercises/practice/forth",
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_executed_cases": 54,
+  "scaling_token_sizes": [
+    100,
+    1000,
+    10000
+  ],
+  "repetitions_per_size": 7,
+  "expected_complexity_flat_tokens": "O(N) time and O(N) space",
+  "expected_scaling_output": [
+    3,
+    3
+  ]
+}
