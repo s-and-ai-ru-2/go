@@ -1,0 +1,29 @@
+$ go test -count=1 -json ./...
+=== RUN   TestPrimeFactors
+=== RUN   TestPrimeFactors/no_factors
+--- PASS: TestPrimeFactors/no_factors (0.00s)
+=== RUN   TestPrimeFactors/prime_number
+--- PASS: TestPrimeFactors/prime_number (0.00s)
+=== RUN   TestPrimeFactors/another_prime_number
+--- PASS: TestPrimeFactors/another_prime_number (0.00s)
+=== RUN   TestPrimeFactors/square_of_a_prime
+--- PASS: TestPrimeFactors/square_of_a_prime (0.00s)
+=== RUN   TestPrimeFactors/product_of_first_prime
+--- PASS: TestPrimeFactors/product_of_first_prime (0.00s)
+=== RUN   TestPrimeFactors/cube_of_a_prime
+--- PASS: TestPrimeFactors/cube_of_a_prime (0.00s)
+=== RUN   TestPrimeFactors/product_of_second_prime
+--- PASS: TestPrimeFactors/product_of_second_prime (0.00s)
+=== RUN   TestPrimeFactors/product_of_third_prime
+--- PASS: TestPrimeFactors/product_of_third_prime (0.00s)
+=== RUN   TestPrimeFactors/product_of_first_and_second_prime
+--- PASS: TestPrimeFactors/product_of_first_and_second_prime (0.00s)
+=== RUN   TestPrimeFactors/product_of_primes_and_non-primes
+--- PASS: TestPrimeFactors/product_of_primes_and_non-primes (0.00s)
+=== RUN   TestPrimeFactors/product_of_primes
+--- PASS: TestPrimeFactors/product_of_primes (0.00s)
+=== RUN   TestPrimeFactors/factors_include_a_large_prime
+--- PASS: TestPrimeFactors/factors_include_a_large_prime (0.00s)
+--- PASS: TestPrimeFactors (0.00s)
+PASS
+ok  	primefactors	0.002s
