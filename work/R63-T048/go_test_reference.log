@@ -1,0 +1,41 @@
+$ go test -count=1 -json ./...
+=== RUN   TestKindsNotEqual
+--- PASS: TestKindsNotEqual (0.00s)
+=== RUN   TestKind
+=== RUN   TestKind/same_length_(2)
+--- PASS: TestKind/same_length_(2) (0.00s)
+=== RUN   TestKind/same_length_(10)
+--- PASS: TestKind/same_length_(10) (0.00s)
+=== RUN   TestKind/b_=_c_=_4
+--- PASS: TestKind/b_=_c_=_4 (0.00s)
+=== RUN   TestKind/a_=_c_=_4
+--- PASS: TestKind/a_=_c_=_4 (0.00s)
+=== RUN   TestKind/a_=_b_=_4
+--- PASS: TestKind/a_=_b_=_4 (0.00s)
+=== RUN   TestKind/a_=_b_=_10
+--- PASS: TestKind/a_=_b_=_10 (0.00s)
+=== RUN   TestKind/no_sides_equal_(3,_4,_5)
+--- PASS: TestKind/no_sides_equal_(3,_4,_5) (0.00s)
+=== RUN   TestKind/no_sides_equal_(10,_11,_12)
+--- PASS: TestKind/no_sides_equal_(10,_11,_12) (0.00s)
+=== RUN   TestKind/no_sides_equal_(5,_4,_2)
+--- PASS: TestKind/no_sides_equal_(5,_4,_2) (0.00s)
+=== RUN   TestKind/no_sides_equal_(0.4,_0.6,_0.3)
+--- PASS: TestKind/no_sides_equal_(0.4,_0.6,_0.3) (0.00s)
+=== RUN   TestKind/no_sides_equal_(5,_4,_6)_|_2a=b+c
+--- PASS: TestKind/no_sides_equal_(5,_4,_6)_|_2a=b+c (0.00s)
+=== RUN   TestKind/no_sides_equal_(6,_4,_5)_|_2c=a+b
+--- PASS: TestKind/no_sides_equal_(6,_4,_5)_|_2c=a+b (0.00s)
+=== RUN   TestKind/all_sides_zero
+--- PASS: TestKind/all_sides_zero (0.00s)
+=== RUN   TestKind/negative_length
+--- PASS: TestKind/negative_length (0.00s)
+=== RUN   TestKind/not_a_triangle_(1,_1,_3)
+--- PASS: TestKind/not_a_triangle_(1,_1,_3) (0.00s)
+=== RUN   TestKind/not_a_triangle_(2,_5,_2)
+--- PASS: TestKind/not_a_triangle_(2,_5,_2) (0.00s)
+=== RUN   TestKind/not_a_triangle_(7,_3,_2)
+--- PASS: TestKind/not_a_triangle_(7,_3,_2) (0.00s)
+--- PASS: TestKind (0.00s)
+PASS
+ok  	triangle	0.002s

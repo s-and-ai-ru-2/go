@@ -1,0 +1,234 @@
+{
+  "task": "R63-T048",
+  "generated_at": "2026-11-30T03:38:26+00:00",
+  "tool_versions": {
+    "go": "go version go1.24.7 linux/amd64",
+    "gofmt": "bundled with go",
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "git_head": "dafded5b8d89b1d289053efb9a7b2783a22a07b0"
+  },
+  "local_toolchain_override": true,
+  "inputs": {
+    "exercise": "exercises/practice/triangle",
+    "declared_files": {
+      "solution": [
+        "triangle.go"
+      ],
+      "test": [
+        "triangle_test.go"
+      ],
+      "example": [
+        ".meta/example.go"
+      ]
+    },
+    "named_cases": [
+      "same length (2)",
+      "same length (10)",
+      "b = c = 4",
+      "a = c = 4",
+      "a = b = 4",
+      "a = b = 10",
+      "no sides equal (3, 4, 5)",
+      "no sides equal (10, 11, 12)",
+      "no sides equal (5, 4, 2)",
+      "no sides equal (0.4, 0.6, 0.3)",
+      "no sides equal (5, 4, 6) | 2a=b+c",
+      "no sides equal (6, 4, 5) | 2c=a+b",
+      "all sides zero",
+      "negative length",
+      "not a triangle (1, 1, 3)",
+      "not a triangle (2, 5, 2)",
+      "not a triangle (7, 3, 2)"
+    ],
+    "enabled_toml_cases": 19,
+    "learner_sha256": {
+      "exercises/practice/triangle/triangle.go": "8338d2d65c669a5f60e18456694925c8337b3ad5b0f0ab8a6ad4a6601d3380f3",
+      "exercises/practice/triangle/triangle_test.go": "ebfc1ef8e034e6c6ca59530b09b2226659353a7129b708ee2268e61d39f0f9f9"
+    },
+    "fixtures": [
+      {
+        "fixture": "missing reference",
+        "expected_reason": "files.example: .meta/example.go does not exist",
+        "problems": [
+          "files.example: .meta/example.go does not exist"
+        ]
+      },
+      {
+        "fixture": "missing test",
+        "expected_reason": "files.test: triangle_test.go does not exist",
+        "problems": [
+          "files.test: triangle_test.go does not exist"
+        ]
+      },
+      {
+        "fixture": "path outside the exercise",
+        "expected_reason": "files.example: ../grains/.meta/example.go escapes",
+        "problems": [
+          "files.example: ../grains/.meta/example.go escapes the exercise directory"
+        ]
+      }
+    ],
+    "reference_run": {
+      "command": "go test -count=1 -json ./...",
+      "returncode": 0,
+      "cases_run": 18,
+      "passed": 18,
+      "failed": 0
+    },
+    "self_tests": {
+      "zero_run_cases": 0,
+      "broken_returncode": 1,
+      "broken_failed_cases": 11
+    }
+  },
+  "assertions": [
+    {
+      "name": "real config.json passes tools/course_checks/r63-t048.py",
+      "ok": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "fixture 'missing reference' is rejected for its intended reason",
+      "ok": true,
+      "expected": "files.example: .meta/example.go does not exist",
+      "actual": [
+        "files.example: .meta/example.go does not exist"
+      ]
+    },
+    {
+      "name": "fixture 'missing test' is rejected for its intended reason",
+      "ok": true,
+      "expected": "files.test: triangle_test.go does not exist",
+      "actual": [
+        "files.test: triangle_test.go does not exist"
+      ]
+    },
+    {
+      "name": "fixture 'path outside the exercise' is rejected for its intended reason",
+      "ok": true,
+      "expected": "files.example: ../grains/.meta/example.go escapes",
+      "actual": [
+        "files.example: ../grains/.meta/example.go escapes the exercise directory"
+      ]
+    },
+    {
+      "name": "reference: go test exit code is 0",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "reference: at least one case executed",
+      "ok": true,
+      "expected": ">0",
+      "actual": 18
+    },
+    {
+      "name": "reference: no failing cases",
+      "ok": true,
+      "expected": 0,
+      "actual": 0
+    },
+    {
+      "name": "reference: all 17 named cases passed",
+      "ok": true,
+      "expected": [],
+      "actual": []
+    },
+    {
+      "name": "learner stub is still unsolved (its go test run fails)",
+      "ok": true,
+      "expected": "non-zero",
+      "actual": 1
+    },
+    {
+      "name": "TestKindsNotEqual ran and passed",
+      "ok": true,
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "self-test: zero-test run is rejected",
+      "ok": true,
+      "expected": "rejected",
+      "actual": [
+        "zero test cases executed"
+      ]
+    },
+    {
+      "name": "self-test: failing reference gives non-zero child exit and is rejected",
+      "ok": true,
+      "expected": "non-zero + rejected",
+      "actual": {
+        "returncode": 1,
+        "verdict": [
+          "go test exited with 1",
+          "11 case(s) failed"
+        ]
+      }
+    },
+    {
+      "name": "docs/maintenance/triangle.md exists",
+      "ok": true,
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "doc names the real solution path `triangle.go`",
+      "ok": true,
+      "expected": "triangle.go",
+      "actual": null
+    },
+    {
+      "name": "doc names the real test path `triangle_test.go`",
+      "ok": true,
+      "expected": "triangle_test.go",
+      "actual": null
+    },
+    {
+      "name": "doc names the real example path `.meta/example.go`",
+      "ok": true,
+      "expected": ".meta/example.go",
+      "actual": null
+    },
+    {
+      "name": "doc distinguishes generated from hand-maintained files",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "doc states the enabled tests.toml count",
+      "ok": true,
+      "expected": "19 enabled",
+      "actual": null
+    },
+    {
+      "name": "doc states the table-case count",
+      "ok": true,
+      "expected": "17 table cases",
+      "actual": null
+    },
+    {
+      "name": "doc gives the reproducible validation commands",
+      "ok": true,
+      "expected": true,
+      "actual": null
+    },
+    {
+      "name": "learner files unchanged (sha256 before == after)",
+      "ok": true,
+      "expected": {
+        "exercises/practice/triangle/triangle.go": "8338d2d65c669a5f60e18456694925c8337b3ad5b0f0ab8a6ad4a6601d3380f3",
+        "exercises/practice/triangle/triangle_test.go": "ebfc1ef8e034e6c6ca59530b09b2226659353a7129b708ee2268e61d39f0f9f9"
+      },
+      "actual": {
+        "exercises/practice/triangle/triangle.go": "8338d2d65c669a5f60e18456694925c8337b3ad5b0f0ab8a6ad4a6601d3380f3",
+        "exercises/practice/triangle/triangle_test.go": "ebfc1ef8e034e6c6ca59530b09b2226659353a7129b708ee2268e61d39f0f9f9"
+      }
+    }
+  ],
+  "result": "PASS"
+}
