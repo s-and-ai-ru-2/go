@@ -1,0 +1,22 @@
+{
+  "task": "R63-T031",
+  "exercise": "exercises/practice/circular-buffer",
+  "counts_before": {
+    "total": 14,
+    "included": 14,
+    "excluded": 0
+  },
+  "counts_after": {
+    "total": 14,
+    "included": 14,
+    "excluded": 0
+  },
+  "target_uuids": {
+    "28268ed4-4ff3-45f3-820e-895b44d53dfa": "TestRun/reading_empty_buffer_should_fail",
+    "2e6db04a-58a1-425d-ade8-ac30b5f318f3": "TestRun/can_read_an_item_just_written",
+    "90741fe8-a448-45ce-be2b-de009a24c144": "TestRun/each_item_may_only_be_read_once"
+  },
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_executed_cases": 14
+}

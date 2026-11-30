@@ -4,12 +4,15 @@
 
 [28268ed4-4ff3-45f3-820e-895b44d53dfa]
 description = "reading empty buffer should fail"
+comment = "Included: NewBuffer(size) initializes start == end on a ring of size+1; ReadByte() returns (0, errors.New(\"buffer empty\")) when start == end, matching io.ByteReader error semantics instead of sentinel/exception behavior."
 
 [2e6db04a-58a1-425d-ade8-ac30b5f318f3]
 description = "can read an item just written"
+comment = "Included: WriteByte('1') stores '1' at end.Value and advances end (capacity 1 uses size+1=2 ring slots so end.Next() != start); ReadByte() reads start.Value.(byte) and advances start, testing Go byte payload round-trip via io.ByteWriter/io.ByteReader."
 
 [90741fe8-a448-45ce-be2b-de009a24c144]
 description = "each item may only be read once"
+comment = "Included: first ReadByte() consumes the written byte and advances start to equal end; second ReadByte() observes start == end and returns errors.New(\"buffer empty\"), confirming destructive FIFO consumption."
 
 [be0e62d5-da9c-47a8-b037-5db21827baa7]
 description = "items are read in the order they are written"
