@@ -1,0 +1,27 @@
+$ go test -count=1 -json ./...
+=== RUN   TestSquare
+=== RUN   TestSquare/grains_on_square_1
+--- PASS: TestSquare/grains_on_square_1 (0.00s)
+=== RUN   TestSquare/grains_on_square_2
+--- PASS: TestSquare/grains_on_square_2 (0.00s)
+=== RUN   TestSquare/grains_on_square_3
+--- PASS: TestSquare/grains_on_square_3 (0.00s)
+=== RUN   TestSquare/grains_on_square_4
+--- PASS: TestSquare/grains_on_square_4 (0.00s)
+=== RUN   TestSquare/grains_on_square_16
+--- PASS: TestSquare/grains_on_square_16 (0.00s)
+=== RUN   TestSquare/grains_on_square_32
+--- PASS: TestSquare/grains_on_square_32 (0.00s)
+=== RUN   TestSquare/grains_on_square_64
+--- PASS: TestSquare/grains_on_square_64 (0.00s)
+=== RUN   TestSquare/square_0_is_invalid
+--- PASS: TestSquare/square_0_is_invalid (0.00s)
+=== RUN   TestSquare/negative_square_is_invalid
+--- PASS: TestSquare/negative_square_is_invalid (0.00s)
+=== RUN   TestSquare/square_greater_than_64_is_invalid
+--- PASS: TestSquare/square_greater_than_64_is_invalid (0.00s)
+--- PASS: TestSquare (0.00s)
+=== RUN   TestTotal
+--- PASS: TestTotal (0.00s)
+PASS
+ok  	grains	0.002s
