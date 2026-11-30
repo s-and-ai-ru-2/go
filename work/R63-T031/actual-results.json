@@ -1,0 +1,34 @@
+{
+  "task": "R63-T031",
+  "counts_after": {
+    "total": 14,
+    "included": 14,
+    "excluded": 0
+  },
+  "stub_exit_code": 1,
+  "reference_exit_code": 0,
+  "executed_cases_count": 14,
+  "passed_cases": [
+    "TestRun/reading_empty_buffer_should_fail",
+    "TestRun/can_read_an_item_just_written",
+    "TestRun/each_item_may_only_be_read_once",
+    "TestRun/items_are_read_in_the_order_they_are_written",
+    "TestRun/full_buffer_can't_be_written_to",
+    "TestRun/a_read_frees_up_capacity_for_another_write",
+    "TestRun/read_position_is_maintained_even_across_multiple_writes",
+    "TestRun/items_cleared_out_of_buffer_can't_be_read",
+    "TestRun/clear_frees_up_capacity_for_another_write",
+    "TestRun/clear_does_nothing_on_empty_buffer",
+    "TestRun/overwrite_acts_like_write_on_non-full_buffer",
+    "TestRun/overwrite_replaces_the_oldest_item_on_full_buffer",
+    "TestRun/overwrite_replaces_the_oldest_item_remaining_in_buffer_following_a_read",
+    "TestRun/initial_clear_does_not_affect_wrapping_around"
+  ],
+  "failed_cases": [],
+  "target_uuid_rationales": {
+    "28268ed4-4ff3-45f3-820e-895b44d53dfa": "Included: NewBuffer(size) initializes start == end on a ring of size+1; ReadByte() returns (0, errors.New(\"buffer empty\")) when start == end, matching io.ByteReader error semantics instead of sentinel/exception behavior.",
+    "2e6db04a-58a1-425d-ade8-ac30b5f318f3": "Included: WriteByte('1') stores '1' at end.Value and advances end (capacity 1 uses size+1=2 ring slots so end.Next() != start); ReadByte() reads start.Value.(byte) and advances start, testing Go byte payload round-trip via io.ByteWriter/io.ByteReader.",
+    "90741fe8-a448-45ce-be2b-de009a24c144": "Included: first ReadByte() consumes the written byte and advances start to equal end; second ReadByte() observes start == end and returns errors.New(\"buffer empty\"), confirming destructive FIFO consumption."
+  },
+  "gofmt_clean": true
+}
