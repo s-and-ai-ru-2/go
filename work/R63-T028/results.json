@@ -1,0 +1,123 @@
+{
+  "tool_versions": {
+    "go": "go version go1.27.4 darwin/arm64",
+    "python3": "Python 3.14.7"
+  },
+  "inputs": {
+    "exercise_dir": "exercises/practice/go-counting",
+    "solution_file": "go_counting.go",
+    "test_files": [
+      "go_counting_test.go",
+      "cases_test.go"
+    ],
+    "example_file": ".meta/example.go",
+    "expected_enabled_cases": 11
+  },
+  "runs": {
+    "learner_stub": {
+      "candidate": "learner_stub",
+      "returncode": 1,
+      "passed_count": 0,
+      "failed_count": 1,
+      "stderr": ""
+    },
+    "reference_example": {
+      "candidate": "reference_example",
+      "returncode": 0,
+      "passed_count": 11,
+      "failed_count": 0,
+      "stderr": ""
+    },
+    "invalid_fixtures": [
+      {
+        "fixture": "missing_example",
+        "expected_reason": "missing_example",
+        "actual_reason": "missing_example",
+        "message": "Declared example file does not exist: '.meta/does_not_exist.go'",
+        "ok": true
+      },
+      {
+        "fixture": "missing_test",
+        "expected_reason": "missing_test",
+        "actual_reason": "missing_test",
+        "message": "Declared test file does not exist: 'missing_cases_test.go'",
+        "ok": true
+      },
+      {
+        "fixture": "outside_exercise_path",
+        "expected_reason": "outside_exercise",
+        "actual_reason": "outside_exercise",
+        "message": "Path '../outside_escape.go' in files.solution traverses outside /var/folders/xh/zrp_6rvn2sqgd2bxn8pxrk280000gn/T/r63_t028_fixtures_uak49_qj/exercise",
+        "ok": true
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "name": "real_config_valid",
+      "expected": "all declared files resolved inside exercise",
+      "actual": {
+        "solution": [
+          "go_counting.go"
+        ],
+        "test": [
+          "go_counting_test.go",
+          "cases_test.go"
+        ],
+        "example": [
+          ".meta/example.go"
+        ]
+      },
+      "ok": true
+    },
+    {
+      "name": "learner_stub_unsolved",
+      "expected": "non-zero exit",
+      "actual": "returncode=1",
+      "ok": true
+    },
+    {
+      "name": "reference_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reference_executed_count",
+      "expected": 11,
+      "actual": 11,
+      "ok": true
+    },
+    {
+      "name": "reference_no_failed_subtests",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "maintenance_doc_names_paths",
+      "expected": true,
+      "actual": true,
+      "ok": true
+    },
+    {
+      "name": "fixture_missing_example",
+      "expected": "missing_example",
+      "actual": "missing_example",
+      "ok": true
+    },
+    {
+      "name": "fixture_missing_test",
+      "expected": "missing_test",
+      "actual": "missing_test",
+      "ok": true
+    },
+    {
+      "name": "fixture_outside_exercise_path",
+      "expected": "outside_exercise",
+      "actual": "outside_exercise",
+      "ok": true
+    }
+  ],
+  "all_passed": true
+}
