@@ -1,0 +1,26 @@
+goos: darwin
+goarch: arm64
+pkg: forth
+cpu: Apple M5
+BenchmarkScalingN100-10      	    7286	      6959 ns/op	   10418 B/op	      88 allocs/op
+BenchmarkScalingN100-10      	   10000	      6439 ns/op	   10416 B/op	      88 allocs/op
+BenchmarkScalingN100-10      	    9380	      6412 ns/op	   10416 B/op	      88 allocs/op
+BenchmarkScalingN100-10      	   10000	      6375 ns/op	   10416 B/op	      88 allocs/op
+BenchmarkScalingN100-10      	    9172	      6353 ns/op	   10416 B/op	      88 allocs/op
+BenchmarkScalingN100-10      	   10000	      6470 ns/op	   10416 B/op	      88 allocs/op
+BenchmarkScalingN100-10      	   10000	      6282 ns/op	   10416 B/op	      88 allocs/op
+BenchmarkScalingN1000-10     	    1012	     58532 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN1000-10     	    1024	     58309 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN1000-10     	    1008	     58620 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN1000-10     	    1033	     58826 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN1000-10     	    1048	     59310 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN1000-10     	    1008	     59328 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN1000-10     	     954	     59507 ns/op	  111064 B/op	     770 allocs/op
+BenchmarkScalingN10000-10    	     100	    664190 ns/op	 1614188 B/op	    7534 allocs/op
+BenchmarkScalingN10000-10    	     100	    657201 ns/op	 1614191 B/op	    7534 allocs/op
+BenchmarkScalingN10000-10    	     100	    669298 ns/op	 1614188 B/op	    7534 allocs/op
+BenchmarkScalingN10000-10    	     100	    674581 ns/op	 1614189 B/op	    7534 allocs/op
+BenchmarkScalingN10000-10    	     100	    678099 ns/op	 1614187 B/op	    7534 allocs/op
+BenchmarkScalingN10000-10    	     100	    668802 ns/op	 1614190 B/op	    7534 allocs/op
+BenchmarkScalingN10000-10    	     100	    669056 ns/op	 1614192 B/op	    7534 allocs/op
+PASS
