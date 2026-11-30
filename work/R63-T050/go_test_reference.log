@@ -1,0 +1,83 @@
+$ go test -count=1 -json ./...
+=== RUN   TestList
+=== RUN   TestList/pop_gets_element_from_the_list
+--- PASS: TestList/pop_gets_element_from_the_list (0.00s)
+=== RUN   TestList/push/pop_respectively_add/remove_at_the_end_of_the_list
+--- PASS: TestList/push/pop_respectively_add/remove_at_the_end_of_the_list (0.00s)
+=== RUN   TestList/shift_gets_an_element_from_the_list
+--- PASS: TestList/shift_gets_an_element_from_the_list (0.00s)
+=== RUN   TestList/shift_gets_first_element_from_the_list
+--- PASS: TestList/shift_gets_first_element_from_the_list (0.00s)
+=== RUN   TestList/unshift_adds_element_at_start_of_the_list
+--- PASS: TestList/unshift_adds_element_at_start_of_the_list (0.00s)
+=== RUN   TestList/pop,_push,_shift,_and_unshift_can_be_used_in_any_order
+--- PASS: TestList/pop,_push,_shift,_and_unshift_can_be_used_in_any_order (0.00s)
+=== RUN   TestList/count_an_empty_list
+--- PASS: TestList/count_an_empty_list (0.00s)
+=== RUN   TestList/count_a_list_with_items
+--- PASS: TestList/count_a_list_with_items (0.00s)
+=== RUN   TestList/count_is_correct_after_mutation
+--- PASS: TestList/count_is_correct_after_mutation (0.00s)
+=== RUN   TestList/popping_to_empty_doesn't_break_the_list
+--- PASS: TestList/popping_to_empty_doesn't_break_the_list (0.00s)
+=== RUN   TestList/shifting_to_empty_doesn't_break_the_list
+--- PASS: TestList/shifting_to_empty_doesn't_break_the_list (0.00s)
+=== RUN   TestList/deletes_the_only_element
+--- PASS: TestList/deletes_the_only_element (0.00s)
+=== RUN   TestList/deletes_the_element_with_the_specified_value_from_the_list
+--- PASS: TestList/deletes_the_element_with_the_specified_value_from_the_list (0.00s)
+=== RUN   TestList/deletes_the_element_with_the_specified_value_from_the_list,_re-assigns_tail
+--- PASS: TestList/deletes_the_element_with_the_specified_value_from_the_list,_re-assigns_tail (0.00s)
+=== RUN   TestList/deletes_the_element_with_the_specified_value_from_the_list,_re-assigns_head
+--- PASS: TestList/deletes_the_element_with_the_specified_value_from_the_list,_re-assigns_head (0.00s)
+=== RUN   TestList/deletes_the_first_of_two_elements
+--- PASS: TestList/deletes_the_first_of_two_elements (0.00s)
+=== RUN   TestList/deletes_the_second_of_two_elements
+--- PASS: TestList/deletes_the_second_of_two_elements (0.00s)
+=== RUN   TestList/delete_does_not_modify_the_list_if_the_element_is_not_found
+--- PASS: TestList/delete_does_not_modify_the_list_if_the_element_is_not_found (0.00s)
+=== RUN   TestList/deletes_only_the_first_occurrence
+--- PASS: TestList/deletes_only_the_first_occurrence (0.00s)
+--- PASS: TestList (0.00s)
+=== RUN   TestNew
+=== RUN   TestNew/from_5_elements
+--- PASS: TestNew/from_5_elements (0.00s)
+=== RUN   TestNew/from_2_elements
+--- PASS: TestNew/from_2_elements (0.00s)
+=== RUN   TestNew/from_no_element
+--- PASS: TestNew/from_no_element (0.00s)
+=== RUN   TestNew/from_1_element
+--- PASS: TestNew/from_1_element (0.00s)
+--- PASS: TestNew (0.00s)
+=== RUN   TestReverse
+=== RUN   TestReverse/from_5_elements
+--- PASS: TestReverse/from_5_elements (0.00s)
+=== RUN   TestReverse/from_2_elements
+--- PASS: TestReverse/from_2_elements (0.00s)
+=== RUN   TestReverse/from_no_element
+--- PASS: TestReverse/from_no_element (0.00s)
+=== RUN   TestReverse/from_1_element
+--- PASS: TestReverse/from_1_element (0.00s)
+--- PASS: TestReverse (0.00s)
+=== RUN   TestPushPop
+=== RUN   TestPushPop/PushFront_only
+--- PASS: TestPushPop/PushFront_only (0.00s)
+=== RUN   TestPushPop/PushBack_only
+--- PASS: TestPushPop/PushBack_only (0.00s)
+=== RUN   TestPushPop/PopFront_only,_pop_some_elements
+--- PASS: TestPushPop/PopFront_only,_pop_some_elements (0.00s)
+=== RUN   TestPushPop/PopFront_only,_pop_till_empty
+--- PASS: TestPushPop/PopFront_only,_pop_till_empty (0.00s)
+=== RUN   TestPushPop/PopBack_only,_pop_some_elements
+--- PASS: TestPushPop/PopBack_only,_pop_some_elements (0.00s)
+=== RUN   TestPushPop/PopBack_only,_pop_till_empty
+--- PASS: TestPushPop/PopBack_only,_pop_till_empty (0.00s)
+=== RUN   TestPushPop/mixed_actions
+--- PASS: TestPushPop/mixed_actions (0.00s)
+--- PASS: TestPushPop (0.00s)
+=== RUN   TestPushPopStrings
+=== RUN   TestPushPopStrings/Push_and_pop_strings
+--- PASS: TestPushPopStrings/Push_and_pop_strings (0.00s)
+--- PASS: TestPushPopStrings (0.00s)
+PASS
+ok  	linkedlist	0.004s
