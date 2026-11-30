@@ -2,7 +2,7 @@ package sublist
 
 import "slices"
 
-// Sublist checks difference of two lists and
+// Sublist checks the difference of two lists and
 // returns equal, sublist, superlist or unequal according
 // to their relation to each other.
 func Sublist(l1, l2 []int) Relation {
@@ -18,21 +18,19 @@ func Sublist(l1, l2 []int) Relation {
 	}
 }
 
-func contains(l1, l2 []int) bool {
-	if len(l2) == 0 {
+// contains reports whether candidate appears as a contiguous sub-slice of container.
+// Because Sublist checks slices.Equal(l1, l2) first, contains only resolves strict
+// containment where container is at least as long as candidate.
+func contains(container, candidate []int) bool {
+	if len(candidate) == 0 {
 		return true
-	} else if len(l2) > len(l1) {
+	}
+	if len(candidate) > len(container) {
 		return false
 	}
-	for i := range len(l1) - len(l2) + 1 {
-		if l1[i] != l2[0] {
-			continue
-		}
-		rest := true
-		for j, e := range l2 {
-			rest = rest && l1[i+j] == e
-		}
-		if rest {
+	for start := range len(container) - len(candidate) + 1 {
+		// Invariant: start <= len(container)-len(candidate), so the window end is always <= len(container).
+		if slices.Equal(container[start:start+len(candidate)], candidate) {
 			return true
 		}
 	}

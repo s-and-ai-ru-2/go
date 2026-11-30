@@ -1,0 +1,10 @@
+{
+  "task": "R63-T034",
+  "exercise": "exercises/practice/sublist",
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_executed_cases": 18,
+  "expected_before_after_agreement": true,
+  "public_api_unchanged": "func Sublist(l1, l2 []int) Relation",
+  "new_dependencies_added": false
+}
