@@ -1,0 +1,29 @@
+{
+  "representative_cases": [
+    {
+      "description": "hyphenated valid (13 raw chars)",
+      "isbn": "3-598-21508-8",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "description": "no-hyphens valid (10 raw chars)",
+      "isbn": "3598215088",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "description": "too short, invalid (9 raw chars)",
+      "isbn": "359821507",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "canonical_test_count": 22,
+  "timing_ns_op": {
+    "BenchmarkIsValidISBN_Hyphenated-15": 1417.0,
+    "BenchmarkIsValidISBN_NoHyphens-15": 1158.0,
+    "BenchmarkIsValidISBN_TooShort-15": 866.8,
+    "BenchmarkIsValidISBN-15": 19442.0
+  }
+}

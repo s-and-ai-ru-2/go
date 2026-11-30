@@ -1,0 +1,98 @@
+{
+  "task": "R63-T045",
+  "exercise": "isbn-verifier",
+  "student": "Jaidevsingh B Rajpurohit",
+  "student_id": "2601010166",
+  "passed": 22,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "example.go readable",
+      "status": "PASS"
+    },
+    {
+      "check": "config.json readable",
+      "status": "PASS"
+    },
+    {
+      "check": "contains 'Complexity:' annotation",
+      "status": "PASS"
+    },
+    {
+      "check": "contains 'Invariant:' annotation",
+      "status": "PASS"
+    },
+    {
+      "check": "mentions O(1)",
+      "status": "PASS"
+    },
+    {
+      "check": "mentions fixed 10 iterations",
+      "status": "PASS"
+    },
+    {
+      "check": "example.go is gofmt-clean",
+      "status": "PASS"
+    },
+    {
+      "check": "learner stub contains panic (unsolved)",
+      "status": "PASS"
+    },
+    {
+      "check": "learner stub causes test failure (rc != 0)",
+      "status": "PASS"
+    },
+    {
+      "check": "reference: go test exits 0 (all canonical cases pass)",
+      "status": "PASS"
+    },
+    {
+      "check": "non-zero test count: 22 subtests executed",
+      "status": "PASS"
+    },
+    {
+      "check": "dropHyphen \u2264 13 iterations for canonical ISBN-10 input",
+      "status": "PASS"
+    },
+    {
+      "check": "strToSlice \u2264 10 iterations (10 significant chars)",
+      "status": "PASS"
+    },
+    {
+      "check": "calcCheckDigit = 10 multiply-add iterations",
+      "status": "PASS"
+    },
+    {
+      "check": "total \u2264 33 iterations across all phases \u2192 O(1)",
+      "status": "PASS"
+    },
+    {
+      "check": "hyphenated valid (13 raw chars): isbn='3-598-21508-8' \u2192 True (expected True)",
+      "status": "PASS"
+    },
+    {
+      "check": "no-hyphens valid (10 raw chars): isbn='3598215088' \u2192 True (expected True)",
+      "status": "PASS"
+    },
+    {
+      "check": "too short, invalid (9 raw chars): isbn='359821507' \u2192 False (expected False)",
+      "status": "PASS"
+    },
+    {
+      "check": "BenchmarkIsValidISBN_Hyphenated-15: 1417 ns/op (algorithm time, process startup excluded)",
+      "status": "PASS"
+    },
+    {
+      "check": "BenchmarkIsValidISBN_NoHyphens-15: 1158 ns/op (algorithm time, process startup excluded)",
+      "status": "PASS"
+    },
+    {
+      "check": "BenchmarkIsValidISBN_TooShort-15: 866.8 ns/op (algorithm time, process startup excluded)",
+      "status": "PASS"
+    },
+    {
+      "check": "BenchmarkIsValidISBN-15: 19442 ns/op (algorithm time, process startup excluded)",
+      "status": "PASS"
+    }
+  ]
+}

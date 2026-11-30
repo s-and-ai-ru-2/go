@@ -7,6 +7,20 @@ import (
 	"unicode"
 )
 
+// IsValidISBN reports whether isbn is a valid ISBN-10 string.
+//
+// Complexity: O(1) — the ISBN-10 domain is fixed-size (exactly 10
+// significant characters after stripping hyphens). Every call performs a
+// bounded, constant number of operations regardless of the input string's
+// length:
+//
+//   - dropHyphen: at most 13 character iterations (10 digits + up to 3 hyphens).
+//   - strToSlice:  exactly 10 iterations over the stripped string.
+//   - calcCheckDigit: exactly 10 multiply-add operations (the weighted sum
+//     d₁·10 + d₂·9 + … + d₁₀·1) followed by one modulo-11 test.
+//
+// Invariant: an input that does not reduce to exactly 10 significant
+// characters is rejected immediately; no arithmetic is performed on it.
 func IsValidISBN(isbn string) bool {
 	isbn = dropHyphen(isbn)
 

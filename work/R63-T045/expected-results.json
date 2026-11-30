@@ -1,0 +1,17 @@
+[
+  {
+    "description": "hyphenated valid (13 raw chars)",
+    "isbn": "3-598-21508-8",
+    "expected": true
+  },
+  {
+    "description": "no-hyphens valid (10 raw chars)",
+    "isbn": "3598215088",
+    "expected": true
+  },
+  {
+    "description": "too short, invalid (9 raw chars)",
+    "isbn": "359821507",
+    "expected": false
+  }
+]
