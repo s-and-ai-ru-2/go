@@ -1,0 +1,37 @@
+{
+  "task": "R63-T032",
+  "exercise": "exercises/practice/hello-world",
+  "sync_mode": "configlet_offline",
+  "configlet_version": "4.0.3",
+  "sync_runs": [
+    {
+      "copy": 1,
+      "returncode": 0,
+      "stdout": "Checking exercises...\n[info] hello-world: included 1 missing test case\nThe `hello-world` exercise has up-to-date docs!\nThe `hello-world` exercise has up-to-date metadata!\nThe `hello-world` exercise has up-to-date tests!",
+      "regenerated_toml_matches_data": true
+    },
+    {
+      "copy": 2,
+      "returncode": 0,
+      "stdout": "Checking exercises...\n[info] hello-world: included 1 missing test case\nThe `hello-world` exercise has up-to-date docs!\nThe `hello-world` exercise has up-to-date metadata!\nThe `hello-world` exercise has up-to-date tests!",
+      "regenerated_toml_matches_data": true
+    }
+  ],
+  "canonical_cases": {
+    "af9ffe10-dc13-42d8-a742-e7bdafac449d": {
+      "description": "Say Hi!"
+    }
+  },
+  "has_gen_go": false,
+  "two_copy_test_match": true,
+  "stub_exit_code": 1,
+  "reference_exit_code": 0,
+  "executed_tests": [
+    "TestHelloWorld"
+  ],
+  "passed_tests": [
+    "TestHelloWorld"
+  ],
+  "failed_tests": [],
+  "gofmt_clean": true
+}
