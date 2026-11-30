@@ -1,0 +1,23 @@
+{
+  "task": "R63-T043",
+  "exercise": "exercises/practice/reverse-string",
+  "mutant_original_line": "runes := []rune(s)",
+  "mutant_replaced_line": "runes := []byte(s)",
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_executed_subtests": 8,
+  "expected_mutant_exit_nonzero": true,
+  "expected_rejecting_tests": {
+    "TestReverse/wide_characters": "1bed0f8a-13b0-4bd3-9d59-3d0593326fa2"
+  },
+  "minimal_reduced_inputs": {
+    "single_multibyte_rune": {
+      "input": "\u00e9",
+      "expected": "\u00e9"
+    },
+    "canonical_wide_characters": {
+      "input": "\u5b50\u732b",
+      "expected": "\u732b\u5b50"
+    }
+  }
+}

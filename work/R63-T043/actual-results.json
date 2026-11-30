@@ -1,0 +1,21 @@
+{
+  "task": "R63-T043",
+  "stub_exit_code": 1,
+  "reference_exit_code": 0,
+  "reference_executed_count": 8,
+  "reference_passed_count": 8,
+  "mutant_exit_code": 1,
+  "mutant_executed_count": 8,
+  "mutant_passed_count": 6,
+  "mutant_failed_tests": [
+    "TestReverse/wide_characters",
+    "TestReverseMultibyte/a_multi-byte_test_case"
+  ],
+  "mutant_failure_outputs": {
+    "TestReverse/wide_characters": "=== RUN   TestReverse/wide_characters\n    reverse_string_test.go:12: Reverse(\"\u5b50\u732b\") = \"\\xab\\x8c\u742d\\xe5\", want: \"\u732b\u5b50\"\n--- FAIL: TestReverse/wide_characters (0.00s)\n",
+    "TestReverseMultibyte/a_multi-byte_test_case": "=== RUN   TestReverseMultibyte/a_multi-byte_test_case\n    reverse_string_test.go:22: Reverse(\"Hello, \u4e16\u754c\") = \"\\x8c\\x95\u75b8\\xe4 ,olleH\", want: \"\u754c\u4e16 ,olleH\"\n--- FAIL: TestReverseMultibyte/a_multi-byte_test_case (0.00s)\n"
+  },
+  "minimal_reduction_reference_rc": 0,
+  "minimal_reduction_mutant_rc": 1,
+  "gofmt_clean": true
+}
