@@ -1,0 +1,59 @@
+[
+  {
+    "description": "Brown and black",
+    "input": [
+      "brown",
+      "black"
+    ],
+    "expected": 10
+  },
+  {
+    "description": "Blue and grey",
+    "input": [
+      "blue",
+      "grey"
+    ],
+    "expected": 68
+  },
+  {
+    "description": "Yellow and violet",
+    "input": [
+      "yellow",
+      "violet"
+    ],
+    "expected": 47
+  },
+  {
+    "description": "White and red",
+    "input": [
+      "white",
+      "red"
+    ],
+    "expected": 92
+  },
+  {
+    "description": "Orange and orange",
+    "input": [
+      "orange",
+      "orange"
+    ],
+    "expected": 33
+  },
+  {
+    "description": "Ignore additional colors",
+    "input": [
+      "green",
+      "brown",
+      "orange"
+    ],
+    "expected": 51
+  },
+  {
+    "description": "Black and brown, one-digit",
+    "input": [
+      "black",
+      "brown"
+    ],
+    "expected": 1
+  }
+]

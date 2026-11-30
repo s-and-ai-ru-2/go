@@ -1,0 +1,87 @@
+{
+  "task": "R63-T044",
+  "exercise": "resistor-color-duo",
+  "student": "Jaidevsingh B Rajpurohit",
+  "student_id": "2601010166",
+  "passed": 19,
+  "failed": 0,
+  "all_cases_match": true,
+  "checks": [
+    {
+      "check": "before snapshot readable",
+      "status": "PASS"
+    },
+    {
+      "check": "after (refactored) source readable",
+      "status": "PASS"
+    },
+    {
+      "check": "before != after (refactor present)",
+      "status": "PASS"
+    },
+    {
+      "check": "before contains `func Value(colors []string) int`",
+      "status": "PASS"
+    },
+    {
+      "check": "after contains `func Value(colors []string) int`",
+      "status": "PASS"
+    },
+    {
+      "check": "introduces `tens` local variable",
+      "status": "PASS"
+    },
+    {
+      "check": "introduces `ones` local variable",
+      "status": "PASS"
+    },
+    {
+      "check": "uses `tens*10 + ones` expression",
+      "status": "PASS"
+    },
+    {
+      "check": "contains `Invariant:` doc comment",
+      "status": "PASS"
+    },
+    {
+      "check": "after source is gofmt-clean",
+      "status": "PASS"
+    },
+    {
+      "check": "learner stub contains panic (unsolved)",
+      "status": "PASS"
+    },
+    {
+      "check": "learner stub causes test failure (rc != 0)",
+      "status": "PASS"
+    },
+    {
+      "check": "Brown and black: before=10 after=10 expected=10",
+      "status": "PASS"
+    },
+    {
+      "check": "Blue and grey: before=68 after=68 expected=68",
+      "status": "PASS"
+    },
+    {
+      "check": "Yellow and violet: before=47 after=47 expected=47",
+      "status": "PASS"
+    },
+    {
+      "check": "White and red: before=92 after=92 expected=92",
+      "status": "PASS"
+    },
+    {
+      "check": "Orange and orange: before=33 after=33 expected=33",
+      "status": "PASS"
+    },
+    {
+      "check": "Ignore additional colors: before=51 after=51 expected=51",
+      "status": "PASS"
+    },
+    {
+      "check": "Black and brown, one-digit: before=1 after=1 expected=1",
+      "status": "PASS"
+    }
+  ]
+}
