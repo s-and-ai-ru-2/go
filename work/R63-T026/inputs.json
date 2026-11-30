@@ -1,0 +1,11 @@
+{
+  "exercise_dir": "exercises/practice/split-second-stopwatch",
+  "solution_file": "split_second_stopwatch.go",
+  "test_files": [
+    "split_second_stopwatch_test.go",
+    "cases_test.go"
+  ],
+  "example_file": ".meta/example.go",
+  "alternative_file": "work/R63-T026/alternative_split_second_stopwatch.go",
+  "expected_enabled_cases": 29
+}
