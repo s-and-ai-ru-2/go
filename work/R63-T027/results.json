@@ -1,0 +1,112 @@
+{
+  "tool_versions": {
+    "go": "go version go1.27.4 darwin/arm64",
+    "python3": "Python 3.14.7"
+  },
+  "inputs": {
+    "exercise_dir": "exercises/practice/rectangles",
+    "solution_file": "rectangles.go",
+    "test_files": [
+      "rectangles_test.go",
+      "cases_test.go"
+    ],
+    "example_file": ".meta/example.go",
+    "hints_file": "exercises/practice/rectangles/.docs/hints.md",
+    "expected_enabled_cases": 14
+  },
+  "runs": {
+    "learner_stub": {
+      "candidate": "learner_stub",
+      "returncode": 1,
+      "passed_count": 0,
+      "failed_count": 1,
+      "stderr": ""
+    },
+    "reference_example": {
+      "candidate": "reference_example",
+      "returncode": 0,
+      "passed_count": 14,
+      "failed_count": 0,
+      "stderr": ""
+    },
+    "micro_examples": [
+      {
+        "name": "ascii_byte_indexing",
+        "returncode": 0,
+        "expected": "bytes=3 col1='-' isPlus=true",
+        "actual": "bytes=3 col1='-' isPlus=true",
+        "stderr": ""
+      },
+      {
+        "name": "utf8_multibyte_pitfall",
+        "returncode": 0,
+        "expected": "bytes=5 runes=3 col1_byte=0xe2",
+        "actual": "bytes=5 runes=3 col1_byte=0xe2",
+        "stderr": ""
+      }
+    ]
+  },
+  "assertions": [
+    {
+      "name": "learner_stub_unsolved",
+      "expected": "non-zero exit",
+      "actual": "returncode=1",
+      "ok": true
+    },
+    {
+      "name": "reference_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reference_executed_count",
+      "expected": 14,
+      "actual": 14,
+      "ok": true
+    },
+    {
+      "name": "reference_no_failed_subtests",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "micro_ascii_byte_indexing_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "micro_ascii_byte_indexing_output_matches",
+      "expected": "bytes=3 col1='-' isPlus=true",
+      "actual": "bytes=3 col1='-' isPlus=true",
+      "ok": true
+    },
+    {
+      "name": "micro_ascii_byte_indexing_documented_in_hints",
+      "expected": "code and expected output present in hints.md",
+      "actual": true,
+      "ok": true
+    },
+    {
+      "name": "micro_utf8_multibyte_pitfall_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "micro_utf8_multibyte_pitfall_output_matches",
+      "expected": "bytes=5 runes=3 col1_byte=0xe2",
+      "actual": "bytes=5 runes=3 col1_byte=0xe2",
+      "ok": true
+    },
+    {
+      "name": "micro_utf8_multibyte_pitfall_documented_in_hints",
+      "expected": "code and expected output present in hints.md",
+      "actual": true,
+      "ok": true
+    }
+  ],
+  "all_passed": true
+}
