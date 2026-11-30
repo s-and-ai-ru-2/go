@@ -1,0 +1,102 @@
+{
+  "task": "R63-T034",
+  "stub_exit_code": 1,
+  "before_executed_count": 18,
+  "before_passed_count": 18,
+  "after_executed_count": 18,
+  "after_passed_count": 18,
+  "before_after_agree": true,
+  "gofmt_clean": true,
+  "case_comparisons": [
+    {
+      "description": "empty lists",
+      "got": "equal",
+      "expected": "equal"
+    },
+    {
+      "description": "empty list within non empty list",
+      "got": "sublist",
+      "expected": "sublist"
+    },
+    {
+      "description": "non empty list contains empty list",
+      "got": "superlist",
+      "expected": "superlist"
+    },
+    {
+      "description": "list equals itself",
+      "got": "equal",
+      "expected": "equal"
+    },
+    {
+      "description": "different lists",
+      "got": "unequal",
+      "expected": "unequal"
+    },
+    {
+      "description": "false start",
+      "got": "sublist",
+      "expected": "sublist"
+    },
+    {
+      "description": "consecutive",
+      "got": "sublist",
+      "expected": "sublist"
+    },
+    {
+      "description": "sublist at start",
+      "got": "sublist",
+      "expected": "sublist"
+    },
+    {
+      "description": "sublist in middle",
+      "got": "sublist",
+      "expected": "sublist"
+    },
+    {
+      "description": "sublist at end",
+      "got": "sublist",
+      "expected": "sublist"
+    },
+    {
+      "description": "at start of superlist",
+      "got": "superlist",
+      "expected": "superlist"
+    },
+    {
+      "description": "in middle of superlist",
+      "got": "superlist",
+      "expected": "superlist"
+    },
+    {
+      "description": "at end of superlist",
+      "got": "superlist",
+      "expected": "superlist"
+    },
+    {
+      "description": "first list missing element from second list",
+      "got": "unequal",
+      "expected": "unequal"
+    },
+    {
+      "description": "second list missing element from first list",
+      "got": "unequal",
+      "expected": "unequal"
+    },
+    {
+      "description": "first list missing additional digits from second list",
+      "got": "unequal",
+      "expected": "unequal"
+    },
+    {
+      "description": "order matters to a list",
+      "got": "unequal",
+      "expected": "unequal"
+    },
+    {
+      "description": "same digits but different numbers",
+      "got": "unequal",
+      "expected": "unequal"
+    }
+  ]
+}
