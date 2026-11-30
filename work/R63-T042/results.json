@@ -1,0 +1,72 @@
+{
+  "task": "R63-T042",
+  "exercise": "exercises/practice/twelve-days",
+  "tool_versions": {
+    "go": "go version go1.27.4 darwin/arm64",
+    "python": "Python 3.14.6",
+    "git": "git version 2.54.0 (Apple Git-157)",
+    "configlet": "4.0.3"
+  },
+  "expected": {
+    "task": "R63-T042",
+    "exercise": "exercises/practice/twelve-days",
+    "expected_canonical_cases": 15,
+    "anchor_uuids": {
+      "da8b9013-b1e8-49df-b6ef-ddec0219e398": "recites first three verses of the song",
+      "c095af0d-3137-4653-ad32-bfb899eda24c": "recites three verses from the middle of the song",
+      "20921bc9-cc52-4627-80b3-198cbbfcf9b7": "recites the whole song"
+    },
+    "expected_stub_exit_nonzero": true,
+    "expected_reference_exit_code": 0,
+    "expected_two_copy_test_match": true,
+    "expected_committed_test_match": true,
+    "expected_min_passed_tests": 13
+  },
+  "actual": {
+    "task": "R63-T042",
+    "exercise": "exercises/practice/twelve-days",
+    "two_copy_test_match": true,
+    "committed_test_match": true,
+    "stub_exit_code": 1,
+    "reference_exit_code": 0,
+    "executed_tests": [
+      "TestVerse",
+      "TestVerse/first_day_a_partridge_in_a_pear_tree",
+      "TestVerse/second_day_two_turtle_doves",
+      "TestVerse/third_day_three_french_hens",
+      "TestVerse/fourth_day_four_calling_birds",
+      "TestVerse/fifth_day_five_gold_rings",
+      "TestVerse/sixth_day_six_geese-a-laying",
+      "TestVerse/seventh_day_seven_swans-a-swimming",
+      "TestVerse/eighth_day_eight_maids-a-milking",
+      "TestVerse/ninth_day_nine_ladies_dancing",
+      "TestVerse/tenth_day_ten_lords-a-leaping",
+      "TestVerse/eleventh_day_eleven_pipers_piping",
+      "TestVerse/twelfth_day_twelve_drummers_drumming",
+      "TestSong"
+    ],
+    "passed_tests": [
+      "TestVerse/first_day_a_partridge_in_a_pear_tree",
+      "TestVerse/second_day_two_turtle_doves",
+      "TestVerse/third_day_three_french_hens",
+      "TestVerse/fourth_day_four_calling_birds",
+      "TestVerse/fifth_day_five_gold_rings",
+      "TestVerse/sixth_day_six_geese-a-laying",
+      "TestVerse/seventh_day_seven_swans-a-swimming",
+      "TestVerse/eighth_day_eight_maids-a-milking",
+      "TestVerse/ninth_day_nine_ladies_dancing",
+      "TestVerse/tenth_day_ten_lords-a-leaping",
+      "TestVerse/eleventh_day_eleven_pipers_piping",
+      "TestVerse/twelfth_day_twelve_drummers_drumming",
+      "TestVerse",
+      "TestSong"
+    ],
+    "failed_tests": [],
+    "gofmt_clean": true,
+    "anchor_uuids": {
+      "da8b9013-b1e8-49df-b6ef-ddec0219e398": "recites first three verses of the song",
+      "c095af0d-3137-4653-ad32-bfb899eda24c": "recites three verses from the middle of the song",
+      "20921bc9-cc52-4627-80b3-198cbbfcf9b7": "recites the whole song"
+    }
+  }
+}

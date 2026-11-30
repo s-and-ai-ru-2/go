@@ -1,0 +1,15 @@
+{
+  "task": "R63-T042",
+  "exercise": "exercises/practice/twelve-days",
+  "expected_canonical_cases": 15,
+  "anchor_uuids": {
+    "da8b9013-b1e8-49df-b6ef-ddec0219e398": "recites first three verses of the song",
+    "c095af0d-3137-4653-ad32-bfb899eda24c": "recites three verses from the middle of the song",
+    "20921bc9-cc52-4627-80b3-198cbbfcf9b7": "recites the whole song"
+  },
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_two_copy_test_match": true,
+  "expected_committed_test_match": true,
+  "expected_min_passed_tests": 13
+}
