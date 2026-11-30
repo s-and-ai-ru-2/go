@@ -1,0 +1,94 @@
+{
+  "tool_versions": {
+    "go": "go version go1.27.4 darwin/arm64",
+    "python3": "Python 3.14.7"
+  },
+  "inputs": {
+    "exercise_dir": "exercises/practice/split-second-stopwatch",
+    "solution_file": "split_second_stopwatch.go",
+    "test_files": [
+      "split_second_stopwatch_test.go",
+      "cases_test.go"
+    ],
+    "example_file": ".meta/example.go",
+    "alternative_file": "work/R63-T026/alternative_split_second_stopwatch.go",
+    "expected_enabled_cases": 29
+  },
+  "runs": {
+    "learner_stub": {
+      "candidate": "learner_stub",
+      "source": "learner_stub",
+      "returncode": 1,
+      "passed_count": 0,
+      "failed_count": 1,
+      "stderr": ""
+    },
+    "reference_example": {
+      "candidate": "reference_example",
+      "source": "exercises/practice/split-second-stopwatch/.meta/example.go",
+      "returncode": 0,
+      "passed_count": 29,
+      "failed_count": 0,
+      "stderr": ""
+    },
+    "alternative": {
+      "candidate": "alternative",
+      "source": "work/R63-T026/alternative_split_second_stopwatch.go",
+      "returncode": 0,
+      "passed_count": 29,
+      "failed_count": 0,
+      "stderr": ""
+    }
+  },
+  "assertions": [
+    {
+      "name": "learner_stub_unsolved",
+      "expected": "non-zero exit (unsolved)",
+      "actual": "returncode=1",
+      "ok": true
+    },
+    {
+      "name": "reference_example_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reference_example_executed_count",
+      "expected": 29,
+      "actual": 29,
+      "ok": true
+    },
+    {
+      "name": "reference_example_no_failed_subtests",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "alternative_exit_zero",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "alternative_executed_count",
+      "expected": 29,
+      "actual": 29,
+      "ok": true
+    },
+    {
+      "name": "alternative_no_failed_subtests",
+      "expected": 0,
+      "actual": 0,
+      "ok": true
+    },
+    {
+      "name": "reference_and_alternative_agree",
+      "expected": 29,
+      "actual": 29,
+      "ok": true
+    }
+  ],
+  "all_passed": true
+}
