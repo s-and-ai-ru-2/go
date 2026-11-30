@@ -1,0 +1,22 @@
+{
+  "task": "R63-T041",
+  "exercise": "exercises/practice/perfect-numbers",
+  "counts_before": {
+    "total": 14,
+    "included": 14,
+    "excluded": 0
+  },
+  "counts_after": {
+    "total": 14,
+    "included": 14,
+    "excluded": 0
+  },
+  "target_uuids": {
+    "163e8e86-7bfd-4ee2-bd68-d083dc3381a3": "TestClassifiesCorrectly/Smallest_perfect_number_is_classified_correctly",
+    "169a7854-0431-4ae0-9815-c3b6d967436d": "TestClassifiesCorrectly/Medium_perfect_number_is_classified_correctly",
+    "ee3627c4-7b36-4245-ba7c-8727d585f402": "TestClassifiesCorrectly/Large_perfect_number_is_classified_correctly"
+  },
+  "expected_stub_exit_nonzero": true,
+  "expected_reference_exit_code": 0,
+  "expected_executed_cases": 14
+}

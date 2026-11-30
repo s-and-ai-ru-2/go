@@ -1,0 +1,74 @@
+{
+  "task": "R63-T041",
+  "exercise": "exercises/practice/perfect-numbers",
+  "tool_versions": {
+    "python": "Python 3.14.6",
+    "go": "go version go1.27.4 darwin/arm64",
+    "git": "git version 2.54.0 (Apple Git-157)"
+  },
+  "inputs": {
+    "config_path": "exercises/practice/perfect-numbers/.meta/config.json",
+    "tests_toml_path": "exercises/practice/perfect-numbers/.meta/tests.toml",
+    "target_uuids": [
+      "163e8e86-7bfd-4ee2-bd68-d083dc3381a3",
+      "169a7854-0431-4ae0-9815-c3b6d967436d",
+      "ee3627c4-7b36-4245-ba7c-8727d585f402"
+    ]
+  },
+  "expected": {
+    "task": "R63-T041",
+    "exercise": "exercises/practice/perfect-numbers",
+    "counts_before": {
+      "total": 14,
+      "included": 14,
+      "excluded": 0
+    },
+    "counts_after": {
+      "total": 14,
+      "included": 14,
+      "excluded": 0
+    },
+    "target_uuids": {
+      "163e8e86-7bfd-4ee2-bd68-d083dc3381a3": "TestClassifiesCorrectly/Smallest_perfect_number_is_classified_correctly",
+      "169a7854-0431-4ae0-9815-c3b6d967436d": "TestClassifiesCorrectly/Medium_perfect_number_is_classified_correctly",
+      "ee3627c4-7b36-4245-ba7c-8727d585f402": "TestClassifiesCorrectly/Large_perfect_number_is_classified_correctly"
+    },
+    "expected_stub_exit_nonzero": true,
+    "expected_reference_exit_code": 0,
+    "expected_executed_cases": 14
+  },
+  "actual": {
+    "task": "R63-T041",
+    "counts_after": {
+      "total": 14,
+      "included": 14,
+      "excluded": 0
+    },
+    "stub_exit_code": 1,
+    "reference_exit_code": 0,
+    "executed_cases_count": 14,
+    "passed_cases": [
+      "TestClassifiesCorrectly/Smallest_perfect_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Medium_perfect_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Large_perfect_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Smallest_abundant_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Medium_abundant_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Large_abundant_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Perfect_square_abundant_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Smallest_prime_deficient_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Smallest_non-prime_deficient_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Medium_deficient_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Large_deficient_number_is_classified_correctly",
+      "TestClassifiesCorrectly/Edge_case_(no_factors_other_than_itself)_is_classified_correctly",
+      "TestClassifiesCorrectly/Zero_is_rejected_(as_it_is_not_a_positive_integer)",
+      "TestClassifiesCorrectly/Negative_integer_is_rejected_(as_it_is_not_a_positive_integer)"
+    ],
+    "failed_cases": [],
+    "target_uuid_rationales": {
+      "163e8e86-7bfd-4ee2-bd68-d083dc3381a3": "Included: Classify(6) iterates i from 1 to 5; proper divisors (1, 2, 3) sum to 6 in int64 (sum == n), returning (ClassificationPerfect, nil).",
+      "169a7854-0431-4ae0-9815-c3b6d967436d": "Included: Classify(28) iterates i from 1 to 27; proper divisors (1, 2, 4, 7, 14) sum to 28 in int64 (sum == n), returning (ClassificationPerfect, nil).",
+      "ee3627c4-7b36-4245-ba7c-8727d585f402": "Included: Classify(33550336) loops i from 1 to n-1 accumulating proper divisors in int64 without overflow within signed 64-bit bounds, matching sum == n and returning (ClassificationPerfect, nil)."
+    },
+    "gofmt_clean": true
+  }
+}

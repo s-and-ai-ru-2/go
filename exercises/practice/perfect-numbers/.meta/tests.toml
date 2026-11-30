@@ -11,12 +11,15 @@
 
 [163e8e86-7bfd-4ee2-bd68-d083dc3381a3]
 description = "Perfect numbers -> Smallest perfect number is classified correctly"
+comment = "Included: Classify(6) iterates i from 1 to 5; proper divisors (1, 2, 3) sum to 6 in int64 (sum == n), returning (ClassificationPerfect, nil)."
 
 [169a7854-0431-4ae0-9815-c3b6d967436d]
 description = "Perfect numbers -> Medium perfect number is classified correctly"
+comment = "Included: Classify(28) iterates i from 1 to 27; proper divisors (1, 2, 4, 7, 14) sum to 28 in int64 (sum == n), returning (ClassificationPerfect, nil)."
 
 [ee3627c4-7b36-4245-ba7c-8727d585f402]
 description = "Perfect numbers -> Large perfect number is classified correctly"
+comment = "Included: Classify(33550336) loops i from 1 to n-1 accumulating proper divisors in int64 without overflow within signed 64-bit bounds, matching sum == n and returning (ClassificationPerfect, nil)."
 
 [80ef7cf8-9ea8-49b9-8b2d-d9cb3db3ed7e]
 description = "Abundant numbers -> Smallest abundant number is classified correctly"
