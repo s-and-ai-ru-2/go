@@ -1,0 +1,13 @@
+{
+  "exercise": "etl",
+  "enabled_cases": [
+    "single letter",
+    "single score with multiple letters",
+    "multiple scores with multiple letters",
+    "multiple scores with differing numbers of letters"
+  ],
+  "expected_case_count": 4,
+  "valid_micro_example_stdout": "1 1 0",
+  "pitfall_micro_example_stdout": "read missing key: 0",
+  "pitfall_micro_example_stderr_contains": "assignment to entry in nil map"
+}

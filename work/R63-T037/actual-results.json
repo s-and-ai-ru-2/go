@@ -1,0 +1,32 @@
+{
+  "stub_rc": 1,
+  "reference_rc": 0,
+  "reference_cases": [
+    {
+      "status": "PASS",
+      "name": "TestTransform/single_letter"
+    },
+    {
+      "status": "PASS",
+      "name": "TestTransform/single_score_with_multiple_letters"
+    },
+    {
+      "status": "PASS",
+      "name": "TestTransform/multiple_scores_with_multiple_letters"
+    },
+    {
+      "status": "PASS",
+      "name": "TestTransform/multiple_scores_with_differing_numbers_of_letters"
+    }
+  ],
+  "valid_micro_example": {
+    "rc": 0,
+    "stdout": "1 1 0"
+  },
+  "pitfall_micro_example": {
+    "rc": 1,
+    "stdout": "read missing key: 0",
+    "stderr_first_line": "panic: assignment to entry in nil map"
+  },
+  "learner_hashes_unchanged": true
+}
