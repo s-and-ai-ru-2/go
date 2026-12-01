@@ -1,0 +1,7 @@
+{
+  "exercise": "accumulate",
+  "reference_expected_rc": 0,
+  "failing_reference_expected_nonzero": true,
+  "zero_test_expected_nonzero": true,
+  "learner_hashes_must_match": true
+}

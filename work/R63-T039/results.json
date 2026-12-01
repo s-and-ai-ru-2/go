@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "expected": {
+    "exercise": "accumulate",
+    "reference_expected_rc": 0,
+    "failing_reference_expected_nonzero": true,
+    "zero_test_expected_nonzero": true,
+    "learner_hashes_must_match": true
+  },
+  "actual": {
+    "stub_rc": 1,
+    "reference_run": {
+      "rc": 0,
+      "status": "PASS",
+      "returncode": 0,
+      "executed_go_tests": 1,
+      "passed_go_tests": 1,
+      "failed_go_tests": 0,
+      "defined_cases_in_suite": 3,
+      "no_tests_to_run": false
+    },
+    "failing_reference_run": {
+      "rc": 1,
+      "status": "FAIL",
+      "returncode": 1,
+      "executed_go_tests": 1,
+      "passed_go_tests": 0,
+      "failed_go_tests": 1,
+      "defined_cases_in_suite": 3,
+      "no_tests_to_run": false
+    },
+    "zero_test_run": {
+      "rc": 1,
+      "status": "FAIL",
+      "returncode": 0,
+      "executed_go_tests": 0,
+      "passed_go_tests": 0,
+      "failed_go_tests": 0,
+      "defined_cases_in_suite": 3,
+      "no_tests_to_run": true
+    },
+    "initial_hashes": {
+      "exercises/practice/accumulate/accumulate.go": "a6485f9126ca5c53b12084d5e31cc6d758329512e4873b9e68df1319fb9eff13",
+      "exercises/practice/accumulate/accumulate_test.go": "01d90f859815a108f723fa724efaafe63d3113a7bab2f43e82984b716c9cc9cc"
+    },
+    "final_hashes": {
+      "exercises/practice/accumulate/accumulate.go": "a6485f9126ca5c53b12084d5e31cc6d758329512e4873b9e68df1319fb9eff13",
+      "exercises/practice/accumulate/accumulate_test.go": "01d90f859815a108f723fa724efaafe63d3113a7bab2f43e82984b716c9cc9cc"
+    },
+    "learner_hashes_unchanged": true
+  }
+}
