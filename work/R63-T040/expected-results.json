@@ -1,0 +1,19 @@
+{
+  "exercise": "secret-handshake",
+  "enabled_cases": [
+    "wink for 1",
+    "double blink for 10",
+    "close your eyes for 100",
+    "jump for 1000",
+    "combine two actions",
+    "reverse two actions",
+    "reversing one action gives the same action",
+    "reversing no actions still gives no actions",
+    "all possible actions",
+    "reverse all possible actions",
+    "do nothing for zero"
+  ],
+  "expected_case_count": 11,
+  "stub_expected_nonzero_exit": true,
+  "reference_expected_rc": 0
+}
