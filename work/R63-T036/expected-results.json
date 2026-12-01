@@ -1,0 +1,12 @@
+{
+  "exercise": "two-fer",
+  "enabled_cases": [
+    "no name given",
+    "a name given",
+    "another name given"
+  ],
+  "expected_case_count": 3,
+  "stub_expected_nonzero_exit": true,
+  "reference_expected_rc": 0,
+  "alternative_expected_rc": 0
+}

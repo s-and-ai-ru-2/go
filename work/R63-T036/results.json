@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "expected": {
+    "exercise": "two-fer",
+    "enabled_cases": [
+      "no name given",
+      "a name given",
+      "another name given"
+    ],
+    "expected_case_count": 3,
+    "stub_expected_nonzero_exit": true,
+    "reference_expected_rc": 0,
+    "alternative_expected_rc": 0
+  },
+  "actual": {
+    "stub_rc": 1,
+    "stub_cases_count": 3,
+    "reference_rc": 0,
+    "reference_cases": [
+      {
+        "status": "PASS",
+        "name": "TestShareWith/no_name_given"
+      },
+      {
+        "status": "PASS",
+        "name": "TestShareWith/a_name_given"
+      },
+      {
+        "status": "PASS",
+        "name": "TestShareWith/another_name_given"
+      }
+    ],
+    "alternative_rc": 0,
+    "alternative_cases": [
+      {
+        "status": "PASS",
+        "name": "TestShareWith/no_name_given"
+      },
+      {
+        "status": "PASS",
+        "name": "TestShareWith/a_name_given"
+      },
+      {
+        "status": "PASS",
+        "name": "TestShareWith/another_name_given"
+      }
+    ],
+    "learner_hashes_unchanged": true
+  }
+}
